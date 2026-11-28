@@ -134,3 +134,8 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 127 | Mehrdad Mehdi | 1. Tehran Waltz 1 |
 | 128 | Toms Mucenieks | 1. Spring Waltz (Mariage d'Amour) |
 | 129 | FeistMusic | 1. Feist - My Moon My Man (Closed Captioned) |
+| 130 | Dee Gees | 1. You Should Be Dancing |
+| 131 | Kelly Clarkson | 1. Creep (Live) |
+| 132 | Capital Cities | 1. Stayin Alive |
+| 133 | Jack and White | 1. How's It Going to Be |
+| 134 | Rufus Wainwright | 1. Across The Universe |

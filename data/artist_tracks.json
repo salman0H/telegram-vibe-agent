@@ -789,5 +789,35 @@
     "tracks": [
       "Feist - My Moon My Man (Closed Captioned)"
     ]
+  },
+  {
+    "artist": "Dee Gees",
+    "tracks": [
+      "You Should Be Dancing"
+    ]
+  },
+  {
+    "artist": "Kelly Clarkson",
+    "tracks": [
+      "Creep (Live)"
+    ]
+  },
+  {
+    "artist": "Capital Cities",
+    "tracks": [
+      "Stayin Alive"
+    ]
+  },
+  {
+    "artist": "Jack and White",
+    "tracks": [
+      "How's It Going to Be"
+    ]
+  },
+  {
+    "artist": "Rufus Wainwright",
+    "tracks": [
+      "Across The Universe"
+    ]
   }
 ]

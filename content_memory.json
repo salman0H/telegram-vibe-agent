@@ -108,7 +108,11 @@
     "beyzaie-stanford-2018-01",
     "babataher-01-01",
     "hockney-spring-2021-01",
-    "jarmusch-limits-2019-01"
+    "jarmusch-limits-2019-01",
+    "solnit-hope-2016-01",
+    "thunberg-climate-2019-01",
+    "tagore-gitanjali-04",
+    "brown-atlas-2021-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -218,37 +222,13 @@
     "92c6132aeae2d9f4207151e25c61ebeb2a4ae193527704a5f9a684cd4fc824ea",
     "26a9139b45d675fcfd3edb0bccb8c7ab1789937bd708d5e8b9ac9e352e657fc2",
     "46aa592dc59190b97dddb358ed8c2d6da5005bc714f28b20f60075044e558f93",
-    "6e9a9ee036aa97e4722757cd78591b9e31db8d0749d63bf1fb30d60ba7028795"
+    "6e9a9ee036aa97e4722757cd78591b9e31db8d0749d63bf1fb30d60ba7028795",
+    "c1f01540855cdc7676dd6bb4ff9548202f3cb6002c14c5b1bb65d1eda021530c",
+    "eb15e7d867b00de6d5b19aef7a519b5e85d0ef2177f12eab9a1ce6429feb6936",
+    "33b60e7389c204f383050ec96c9e7c9be0da398efff89fa83acff8310420ba7c",
+    "a44b10df01580d00eff5493f84b46ee019a6cd9f30641ee210cfd361dd96934d"
   ],
   "recent": [
-    {
-      "text": "دست تو بر دستهٔ قهوه‌ساز سرد می‌ماند، گویی صبرِ یک صبحِ بی‌پایان را می‌کشد.",
-      "poem_id": "rumi-m1-62-05",
-      "author": "مولانا",
-      "style": "address",
-      "lens": "domestic"
-    },
-    {
-      "text": "A coffee cart rolls down the avenue, its wheels humming a familiar cadence that nudges strangers into spontaneous smiles, as the city’s pulse syncs with an unseen promise of friendship.",
-      "poem_id": "blake-auguries-05",
-      "author": "William Blake",
-      "style": "motion",
-      "lens": "city"
-    },
-    {
-      "text": "Trace the trembling line of distant hills as the music lifts a fragile promise across the open plain.",
-      "poem_id": "poe-dream-06",
-      "author": "Edgar Allan Poe",
-      "style": "action",
-      "lens": "landscape"
-    },
-    {
-      "text": "A worn wooden spoon, its handle suddenly humming with the faint heat of a sunrise breath, feels like a quiet promise resting in the palm.",
-      "poem_id": "dickinson-314-05",
-      "author": "Emily Dickinson",
-      "style": "object",
-      "lens": "body"
-    },
     {
       "text": "I press the crumpled paper of our unfinished letters into the cool glass, its faint imprint lingering like a quiet promise that the world will remember us, even when the ink fades.",
       "poem_id": "shakespeare-18-01",
@@ -920,6 +900,34 @@
       "author": "Jim Jarmusch",
       "style": "contrast",
       "lens": "light"
+    },
+    {
+      "text": "I leave the empty hall humming, waiting for the echo you never send, trusting the open floor to hold the steps we might still share.",
+      "poem_id": "solnit-hope-2016-01",
+      "author": "Rebecca Solnit",
+      "style": "address",
+      "lens": "space"
+    },
+    {
+      "text": "Rip a torn page of glossy paper, exposing the raw edge where hidden doubts flicker like a whispered confession.",
+      "poem_id": "thunberg-climate-2019-01",
+      "author": "Greta Thunberg",
+      "style": "action",
+      "lens": "material"
+    },
+    {
+      "text": "A soft buzz from the toaster vibrates the morning air, nudging the sunlight on the countertop into a restless dance of chrome and crumbs.",
+      "poem_id": "tagore-gitanjali-04",
+      "author": "Rabindranath Tagore",
+      "style": "sensation",
+      "lens": "domestic"
+    },
+    {
+      "text": "A plain notebook leafs into a sapling, its pages unfurling tiny leaves that spell the feeling of curiosity, reminding us that naming a growth can water its roots.",
+      "poem_id": "brown-atlas-2021-01",
+      "author": "Brené Brown",
+      "style": "object",
+      "lens": "growth"
     }
   ],
   "pending": {
