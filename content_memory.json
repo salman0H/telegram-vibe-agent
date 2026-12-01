@@ -118,7 +118,11 @@
     "cohen-flame-2018-01",
     "gilbert-daniel-happiness-2020-01",
     "marks-mastering-2018-01",
-    "lamott-hope-2018-01"
+    "lamott-hope-2018-01",
+    "santos-happiness-2022-01",
+    "dalio-principles-2017-01",
+    "rooney-world-2021-01",
+    "byung-chul-han-2021-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -238,37 +242,13 @@
     "1bb82690c07fc264cb9c635ad6b530a5aa0bd733e33c51cd5be3e6aa95e4c8a1",
     "a0eeae9842f018331c77a2867302d0ed54d4a4a4439af2d7a1668457bfac0e78",
     "f053a8f96b53c8fcecfe267d57a32e14c6e63f4dd31b150dbc48e2e38fea0f90",
-    "352deb593a0f16315000c604069b954f67043871371381182cd99eee28ee3917"
+    "352deb593a0f16315000c604069b954f67043871371381182cd99eee28ee3917",
+    "74da5c371615cf3ee519bdf8d71720e336d904eab502bd27635d61236ba951aa",
+    "dca2b321d1c49639f4c844d270319ca3873b0c12cd401388e6e07f651bb95df5",
+    "29b8453e9ebd2f4bfeda7289c2a7a945f71afc43ecd5b328e8aca8133df3929a",
+    "2717ce835893122b4251bca87d216e1f7ffd379bca3c82d5e1c6a6009c6656d5"
   ],
   "recent": [
-    {
-      "text": "On the rain‑slick boulevard, the empty bench keeps your forgotten footsteps, as if the city waits for the one who never returns.",
-      "poem_id": "tennyson-ulysses-03",
-      "author": "Alfred, Lord Tennyson",
-      "style": "address",
-      "lens": "city"
-    },
-    {
-      "text": "A burst of amber light slashes across the dance floor, each step a pulse that propels the night forward like a daring heartbeat.",
-      "poem_id": "henley-invictus-03",
-      "author": "William Ernest Henley",
-      "style": "motion",
-      "lens": "light"
-    },
-    {
-      "text": "A light breeze tingles the skin, nudging the pulse to sync with the playful riff, as if each note invites the world to lean into the moment’s quiet daring.",
-      "poem_id": "kwan-scheiner-2022-01",
-      "author": "Daniel Kwan & Daniel Scheinert",
-      "style": "sensation",
-      "lens": "body"
-    },
-    {
-      "text": "A cracked vinyl sleeve shivers under neon glare, spilling a flash of reckless camaraderie that fuels the engine’s roar and leaves the night humming with unexpected gratitude.",
-      "poem_id": "patchett-precious-2021-01",
-      "author": "Ann Patchett",
-      "style": "fragment",
-      "lens": "material"
-    },
     {
       "text": "Cross the wind‑scarred ridge, each step echoing the quiet fork where yesterday’s promise splits from tomorrow’s unknown.",
       "poem_id": "frost-road-01",
@@ -939,6 +919,34 @@
       "poem_id": "lamott-hope-2018-01",
       "author": "Anne Lamott",
       "style": "motion",
+      "lens": "light"
+    },
+    {
+      "text": "A cool shiver runs over the fingertips as a sheet of metal folds, each crease sounding like a quiet promise of hidden sunrise.",
+      "poem_id": "santos-happiness-2022-01",
+      "author": "Laurie Santos",
+      "style": "sensation",
+      "lens": "material"
+    },
+    {
+      "text": "From the far wall, your silhouette lingers like a quiet echo, reminding me that every misstep can become the floorboards that hold the next step.",
+      "poem_id": "dalio-principles-2017-01",
+      "author": "Ray Dalio",
+      "style": "address",
+      "lens": "space"
+    },
+    {
+      "text": "At dusk the shoreline's tide retreats a foot, leaving a glistening strip where two footprints once met, a silent reminder that even brief closeness reshapes the horizon.",
+      "poem_id": "rooney-world-2021-01",
+      "author": "Sally Rooney",
+      "style": "time",
+      "lens": "landscape"
+    },
+    {
+      "text": "A cracked coffee mug catches a sudden flash of turquoise light, turning its scarred surface into a fleeting portal of hope.",
+      "poem_id": "byung-chul-han-2021-01",
+      "author": "Byung-Chul Han",
+      "style": "object",
       "lens": "light"
     }
   ],
