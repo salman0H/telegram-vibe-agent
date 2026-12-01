@@ -139,3 +139,13 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 132 | Capital Cities | 1. Stayin Alive |
 | 133 | Jack and White | 1. How's It Going to Be |
 | 134 | Rufus Wainwright | 1. Across The Universe |
+| 135 | Tiffany | 1. I Think We're Alone Now |
+| 136 | Passenger | 1. Ain't No Sunshine (Cover) |
+| 137 | Local H | 1. Here Comes the Rain Again |
+| 138 | Santana | 1. She's Not There |
+| 139 | Ryan Adams | 1. Bad Blood |
+| 140 | Shawn Colvin | 1. Crazy |
+| 141 | Otis Redding | 1. Stand by Me |
+| 142 | Blessthefall | 1. Dream On |
+| 143 | Fugees | 1. Killing Me Softly With His Song |
+| 144 | Gym Class Heroes | 1. Under The Bridge |

@@ -113,7 +113,12 @@
     "thunberg-climate-2019-01",
     "tagore-gitanjali-04",
     "brown-atlas-2021-01",
-    "kapadia-documentary-2021-01"
+    "kapadia-documentary-2021-01",
+    "kipchoge-limits-2019-01",
+    "cohen-flame-2018-01",
+    "gilbert-daniel-happiness-2020-01",
+    "marks-mastering-2018-01",
+    "lamott-hope-2018-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -228,44 +233,14 @@
     "eb15e7d867b00de6d5b19aef7a519b5e85d0ef2177f12eab9a1ce6429feb6936",
     "33b60e7389c204f383050ec96c9e7c9be0da398efff89fa83acff8310420ba7c",
     "a44b10df01580d00eff5493f84b46ee019a6cd9f30641ee210cfd361dd96934d",
-    "a80fdf754597933b724a681fbd29883f7105124469991c2ba46c8abcf4e4f969"
+    "a80fdf754597933b724a681fbd29883f7105124469991c2ba46c8abcf4e4f969",
+    "c1c68d580e8c4240317ba5764f60257e4329866c12de0120c979bf63ba29adcb",
+    "1bb82690c07fc264cb9c635ad6b530a5aa0bd733e33c51cd5be3e6aa95e4c8a1",
+    "a0eeae9842f018331c77a2867302d0ed54d4a4a4439af2d7a1668457bfac0e78",
+    "f053a8f96b53c8fcecfe267d57a32e14c6e63f4dd31b150dbc48e2e38fea0f90",
+    "352deb593a0f16315000c604069b954f67043871371381182cd99eee28ee3917"
   ],
   "recent": [
-    {
-      "text": "A sudden teal flash ripples across the hallway, like a fleeting petal catching sunrise, nudging the pulse of the moment forward.",
-      "poem_id": "blake-auguries-02",
-      "author": "William Blake",
-      "style": "motion",
-      "lens": "light"
-    },
-    {
-      "text": "A lone hill’s shadow drifts a foot farther over the meadow as the morning light thins, marking the quiet shift from yesterday’s glow to today’s hush.",
-      "poem_id": "poe-dream-03",
-      "author": "Edgar Allan Poe",
-      "style": "time",
-      "lens": "landscape"
-    },
-    {
-      "text": "Grip the cold metal railing as the surge of distorted chords presses against your ribs, like a storm‑charged breath that steadies the pulse.",
-      "poem_id": "dickinson-314-04",
-      "author": "Emily Dickinson",
-      "style": "action",
-      "lens": "body"
-    },
-    {
-      "text": "A rusted garden trowel sprouts tiny leaves, each blade whispering that even the most stubborn tools can nurture new soil.",
-      "poem_id": "karpathy-learning-2024-01",
-      "author": "Andrej Karpathy",
-      "style": "object",
-      "lens": "growth"
-    },
-    {
-      "text": "A tiny desk lamp flickers in a vast, silent hall, reminding that even the smallest glow persists when the world stretches beyond.",
-      "poem_id": "kaluuya-oscar-2021-01",
-      "author": "Daniel Kaluuya",
-      "style": "contrast",
-      "lens": "space"
-    },
     {
       "text": "On the rain‑slick boulevard, the empty bench keeps your forgotten footsteps, as if the city waits for the one who never returns.",
       "poem_id": "tennyson-ulysses-03",
@@ -929,6 +904,41 @@
       "poem_id": "kapadia-documentary-2021-01",
       "author": "Asif Kapadia",
       "style": "time",
+      "lens": "light"
+    },
+    {
+      "text": "Neon signs flicker as a lone cyclist weaves past closed storefronts, each pedal a quiet promise that the city’s endless avenues still lead somewhere new.",
+      "poem_id": "kipchoge-limits-2019-01",
+      "author": "Eliud Kipchoge",
+      "style": "motion",
+      "lens": "city"
+    },
+    {
+      "text": "A lone kitchen kettle whistles, its steam carving tiny arches that let a shy sunrise slip onto the countertop, reminding the silence that even a cracked mug can hold a bright sip.",
+      "poem_id": "cohen-flame-2018-01",
+      "author": "Leonard Cohen",
+      "style": "fragment",
+      "lens": "domestic"
+    },
+    {
+      "text": "Across the vacant loft, the distant drip of clouds sketches a quiet rhythm, reminding the quiet wanderer that even empty corridors can hold a pulse of unexpected hope.",
+      "poem_id": "gilbert-daniel-happiness-2020-01",
+      "author": "Dan Gilbert",
+      "style": "address",
+      "lens": "space"
+    },
+    {
+      "text": "The guitar's warm pulse presses against the cool air of the studio, as if a hand steadies a breath that refuses to settle.",
+      "poem_id": "marks-mastering-2018-01",
+      "author": "Howard Marks",
+      "style": "contrast",
+      "lens": "body"
+    },
+    {
+      "text": "A shaft of amber rushes across the sidewalk, scattering shadows that chase each other like hurried thoughts, reminding us that forward steps find light even when the path feels uncertain.",
+      "poem_id": "lamott-hope-2018-01",
+      "author": "Anne Lamott",
+      "style": "motion",
       "lens": "light"
     }
   ],
