@@ -122,7 +122,8 @@
     "santos-happiness-2022-01",
     "dalio-principles-2017-01",
     "rooney-world-2021-01",
-    "byung-chul-han-2021-01"
+    "byung-chul-han-2021-01",
+    "tennyson-ulysses-06"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -246,16 +247,10 @@
     "74da5c371615cf3ee519bdf8d71720e336d904eab502bd27635d61236ba951aa",
     "dca2b321d1c49639f4c844d270319ca3873b0c12cd401388e6e07f651bb95df5",
     "29b8453e9ebd2f4bfeda7289c2a7a945f71afc43ecd5b328e8aca8133df3929a",
-    "2717ce835893122b4251bca87d216e1f7ffd379bca3c82d5e1c6a6009c6656d5"
+    "2717ce835893122b4251bca87d216e1f7ffd379bca3c82d5e1c6a6009c6656d5",
+    "bdfd3c695c1cda96512e5f6a4035d863c245df781e8801d3d3479c3d73cb5b26"
   ],
   "recent": [
-    {
-      "text": "Cross the wind‑scarred ridge, each step echoing the quiet fork where yesterday’s promise splits from tomorrow’s unknown.",
-      "poem_id": "frost-road-01",
-      "author": "Robert Frost",
-      "style": "action",
-      "lens": "landscape"
-    },
     {
       "text": "A cracked sidewalk tile, suddenly humming with a stray saxophone’s breath, turns the rush of the boulevard into a brief invitation to chase the next note.",
       "poem_id": "tennyson-ulysses-05",
@@ -948,6 +943,13 @@
       "author": "Byung-Chul Han",
       "style": "object",
       "lens": "light"
+    },
+    {
+      "text": "A folded paper crane rests against a shattered glass window, its fragile wings insisting on flight while the broken pane refuses to hold the wind.",
+      "poem_id": "tennyson-ulysses-06",
+      "author": "Alfred, Lord Tennyson",
+      "style": "contrast",
+      "lens": "material"
     }
   ],
   "pending": {
