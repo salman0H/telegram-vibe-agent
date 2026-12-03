@@ -129,7 +129,11 @@
     "lucas-museum-2024-01",
     "dylan-nobel-2016-01",
     "cox-succession-2023-01",
-    "shakespeare-18-04"
+    "shakespeare-18-04",
+    "eliasson-light-2021-01",
+    "zadie-smith-essays-2020-01",
+    "keats-urn-01",
+    "knuth-art-2021-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -260,37 +264,13 @@
     "55069b9fbc1de4cd145c944d2beda04b782bcba4121c5673b2ac816d78905428",
     "99c5841ab4bff430afb5efc918be3d6c4495ed65fc49ff784d06484dc34a58be",
     "ace4ac8927fff41e855ceebd0faecc2ff21cf7088354b8636e342338ee0aeada",
-    "2652cbcceeb4cf726f811a4103ae24d673e5ceeab7561d88ee5b1315e5ce01e5"
+    "2652cbcceeb4cf726f811a4103ae24d673e5ceeab7561d88ee5b1315e5ce01e5",
+    "c5d4e408fdbfd4a767fb98431aa8fc25a6b12dd479fc7eb2e2400fe4bd4d2a9c",
+    "c9241e1eafeafc43b861bcd7a97a2a85f7b49b9b951bcd914d94df4f753c827f",
+    "701db430d42bbcc3010fbaf3fbad555e2122593d08b09745e88f90f8d0c9f160",
+    "3b7ab00a8a97f27f3d93c028c3042339467f40675eed0ff8e1a872d5b40161e0"
   ],
   "recent": [
-    {
-      "text": "یک سنگ خشن در دل صحرا، ناگهان با پرتو نور صبح از افق دور، تبدیل به بوم‌نقشی از ضربه‌های ریتمیک می‌شود.",
-      "poem_id": "malekian-ethics-2021-01",
-      "author": "مصطفی ملکیان",
-      "style": "object",
-      "lens": "landscape"
-    },
-    {
-      "text": "بذرهای شبنم بر شاخ‌های بهار می‌چرخند، یاد تو را که در دل خاک نهفته است، به آرامی می‌کشاند.",
-      "poem_id": "attar-mantiq-01",
-      "author": "عطار",
-      "style": "address",
-      "lens": "growth"
-    },
-    {
-      "text": "A sunrise amber glint catches the edge of a cracked window, where the night’s lingering hush slips into a soft, steady pulse.",
-      "poem_id": "mandela-legacy-01",
-      "author": "Nelson Mandela",
-      "style": "time",
-      "lens": "light"
-    },
-    {
-      "text": "باران‌نقطه‌های ریز بر آسفالت خیس، چراغ‌های کم‌سو راه را به رقصی نقره‌ای می‌کشاند؛ هر قدم به سمت نور، زخم‌های دیروز را به سکوی امید می‌سازد.",
-      "poem_id": "garousi-modern-2020-01",
-      "author": "گروس عبدالملکیان",
-      "style": "motion",
-      "lens": "city"
-    },
     {
       "text": "دست‌های ساکت بر لبهٔ شیشه سرد می‌لغزند، گرمای نفس‌پایین در دل شب می‌چرخد و وزن لحظه را به‌هم می‌ریزد.",
       "poem_id": "mehrjui-cinema-2020-01",
@@ -962,6 +942,34 @@
       "author": "William Shakespeare",
       "style": "fragment",
       "lens": "body"
+    },
+    {
+      "text": "Your silhouette lingers in the amber afterglow, a quiet reflection that steadies the pulse of the room.",
+      "poem_id": "eliasson-light-2021-01",
+      "author": "Olafur Eliasson",
+      "style": "address",
+      "lens": "light"
+    },
+    {
+      "text": "A dented kitchen kettle rattles across the countertop, each clank echoing the pulse of a restless night, reminding the room that even broken hinges can still turn toward a new grind.",
+      "poem_id": "zadie-smith-essays-2020-01",
+      "author": "Zadie Smith",
+      "style": "motion",
+      "lens": "domestic"
+    },
+    {
+      "text": "A lone hallway stretches beyond the flickering exit sign, while a single dust mote lingers in the distant glow, as if the room measures both emptiness and presence at once.",
+      "poem_id": "keats-urn-01",
+      "author": "John Keats",
+      "style": "contrast",
+      "lens": "space"
+    },
+    {
+      "text": "A plain sheet of paper folds itself into a hummingbird’s wing, each feather a line of code that sings the quiet confidence of a lone leader stepping into the spotlight.",
+      "poem_id": "knuth-art-2021-01",
+      "author": "Donald Knuth",
+      "style": "object",
+      "lens": "material"
     }
   ],
   "pending": {

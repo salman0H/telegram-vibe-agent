@@ -74,41 +74,5 @@
     "genres": [],
     "caption": "",
     "timestamp": 1794771309
-  },
-  {
-    "message_id": 1637,
-    "performer": "Two Feet",
-    "title": "Lost The Game",
-    "caption": "",
-    "timestamp": 1796260814,
-    "taste_source": "vibe_admin",
-    "taste_tags": []
-  },
-  {
-    "message_id": 1638,
-    "performer": "Accept",
-    "title": "Kill the Pain",
-    "caption": "",
-    "timestamp": 1796260818,
-    "taste_source": "vibe_admin",
-    "taste_tags": []
-  },
-  {
-    "message_id": 1639,
-    "performer": "Craig David",
-    "title": "Rise & Fall",
-    "caption": "",
-    "timestamp": 1796260822,
-    "taste_source": "vibe_admin",
-    "taste_tags": []
-  },
-  {
-    "message_id": 1640,
-    "performer": "Madrugada",
-    "title": "The Frontman",
-    "caption": "",
-    "timestamp": 1796260826,
-    "taste_source": "vibe_admin",
-    "taste_tags": []
   }
 ]
