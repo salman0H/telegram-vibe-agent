@@ -149,3 +149,13 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 142 | Blessthefall | 1. Dream On |
 | 143 | Fugees | 1. Killing Me Softly With His Song |
 | 144 | Gym Class Heroes | 1. Under The Bridge |
+| 145 | Jeff Buckley | 1. Vancouver |
+| 146 | JVKE, Jake Lawson, Zac Lawson | 1. next to you |
+| 147 | girl in red | 1. Rue |
+| 148 | The Neighbourhood | 1. Sadderdaze |
+| 149 | Floor Cry | 1. Happy Together |
+| 150 | Hypnogaja | 1. Here Comes The Rain Again |
+| 151 | Two Feet | 1. Lost The Game |
+| 152 | Accept | 1. Kill the Pain |
+| 153 | Craig David | 1. Rise &amp; Fall |
+| 154 | Madrugada | 1. The Frontman |

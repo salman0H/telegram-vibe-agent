@@ -123,7 +123,13 @@
     "dalio-principles-2017-01",
     "rooney-world-2021-01",
     "byung-chul-han-2021-01",
-    "tennyson-ulysses-06"
+    "tennyson-ulysses-06",
+    "macron-sorbonne-2024-01",
+    "shakespeare-18-02",
+    "lucas-museum-2024-01",
+    "dylan-nobel-2016-01",
+    "cox-succession-2023-01",
+    "shakespeare-18-04"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -248,51 +254,15 @@
     "dca2b321d1c49639f4c844d270319ca3873b0c12cd401388e6e07f651bb95df5",
     "29b8453e9ebd2f4bfeda7289c2a7a945f71afc43ecd5b328e8aca8133df3929a",
     "2717ce835893122b4251bca87d216e1f7ffd379bca3c82d5e1c6a6009c6656d5",
-    "bdfd3c695c1cda96512e5f6a4035d863c245df781e8801d3d3479c3d73cb5b26"
+    "bdfd3c695c1cda96512e5f6a4035d863c245df781e8801d3d3479c3d73cb5b26",
+    "86605fea0875c50d330c1bb1f480d7a433ceca54b98da861fd74b8916902ce55",
+    "c689b20c7240c62886aefd4159f48392a1243c663b0a8307fd7391ce8d1ed99e",
+    "55069b9fbc1de4cd145c944d2beda04b782bcba4121c5673b2ac816d78905428",
+    "99c5841ab4bff430afb5efc918be3d6c4495ed65fc49ff784d06484dc34a58be",
+    "ace4ac8927fff41e855ceebd0faecc2ff21cf7088354b8636e342338ee0aeada",
+    "2652cbcceeb4cf726f811a4103ae24d673e5ceeab7561d88ee5b1315e5ce01e5"
   ],
   "recent": [
-    {
-      "text": "A cracked sidewalk tile, suddenly humming with a stray saxophone’s breath, turns the rush of the boulevard into a brief invitation to chase the next note.",
-      "poem_id": "tennyson-ulysses-05",
-      "author": "Alfred, Lord Tennyson",
-      "style": "object",
-      "lens": "city"
-    },
-    {
-      "text": "A seedling pushes through cracked concrete, listening to a distant call that urges it to rise beyond the noise.",
-      "poem_id": "yeats-innisfree-03",
-      "author": "William Butler Yeats",
-      "style": "motion",
-      "lens": "growth"
-    },
-    {
-      "text": "دست‌ام بر لبهٔ شیشه سرد می‌لغزد؛ نفس‌نفس‌پایین می‌کشد و لحظهٔ گرمای اولیهٔ صبح، همانند نوای خفیف، به تدریج جای خود را به سوزش آفتاب می‌دهد.",
-      "poem_id": "ferdowsi-shahnameh-01",
-      "author": "فردوسی",
-      "style": "time",
-      "lens": "body"
-    },
-    {
-      "text": "A teacup trembles on the windowsill as the night wind hums through the kitchen fan, holding a silent duel between heat and chill.",
-      "poem_id": "kingsolver-demon-2022-01",
-      "author": "Barbara Kingsolver",
-      "style": "contrast",
-      "lens": "domestic"
-    },
-    {
-      "text": "A thin sheet of glass shivers under the riff's electric surge, sending a cool tremor across the skin like sunrise on steel.",
-      "poem_id": "gorman-hill-2021-01",
-      "author": "Amanda Gorman",
-      "style": "sensation",
-      "lens": "material"
-    },
-    {
-      "text": "A narrow corridor yawns, its far wall holding a flicker that refuses to fade, urging the traveler onward.",
-      "poem_id": "yeoh-oscar-2023-01",
-      "author": "Michelle Yeoh",
-      "style": "fragment",
-      "lens": "space"
-    },
     {
       "text": "یک سنگ خشن در دل صحرا، ناگهان با پرتو نور صبح از افق دور، تبدیل به بوم‌نقشی از ضربه‌های ریتمیک می‌شود.",
       "poem_id": "malekian-ethics-2021-01",
@@ -950,6 +920,48 @@
       "author": "Alfred, Lord Tennyson",
       "style": "contrast",
       "lens": "material"
+    },
+    {
+      "text": "A lone teapot spins on the stove, its whistle rising like a quiet summons, urging the room to choose its next breath.",
+      "poem_id": "macron-sorbonne-2024-01",
+      "author": "Emmanuel Macron",
+      "style": "motion",
+      "lens": "domestic"
+    },
+    {
+      "text": "A light draft brushes the back of my neck as I step onto a rain‑slick sidewalk, the city’s murmuring traffic becomes a quiet chorus urging the next stride.",
+      "poem_id": "shakespeare-18-02",
+      "author": "William Shakespeare",
+      "style": "sensation",
+      "lens": "city"
+    },
+    {
+      "text": "When the hallway stretches silent, your laughter lingers like a phantom, and the empty floorboards keep a waiting breath, as if the room still expects your step.",
+      "poem_id": "lucas-museum-2024-01",
+      "author": "George Lucas",
+      "style": "address",
+      "lens": "space"
+    },
+    {
+      "text": "A sheet of torn newspaper rests against a polished steel desk, the rustle of news whispering while the metal holds the room's breath.",
+      "poem_id": "dylan-nobel-2016-01",
+      "author": "Bob Dylan",
+      "style": "contrast",
+      "lens": "material"
+    },
+    {
+      "text": "A cracked vinyl record sprouts tiny green shoots, each leaf humming the chorus of strangers learning to bloom together.",
+      "poem_id": "cox-succession-2023-01",
+      "author": "Brian Cox",
+      "style": "object",
+      "lens": "growth"
+    },
+    {
+      "text": "A warm palm meets the cold drizzle, as if summer sighs through a thin veil, and the breath of the city pauses, then snaps back into rhythm.",
+      "poem_id": "shakespeare-18-04",
+      "author": "William Shakespeare",
+      "style": "fragment",
+      "lens": "body"
     }
   ],
   "pending": {
