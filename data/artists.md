@@ -159,3 +159,5 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 152 | Accept | 1. Kill the Pain |
 | 153 | Craig David | 1. Rise &amp; Fall |
 | 154 | Madrugada | 1. The Frontman |
+| 155 | Warhaus | 1. Love's A Stranger |
+| 156 | Palaye Royale | 1. Fever Dream<br>2. Oblivion |

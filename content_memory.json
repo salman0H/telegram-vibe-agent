@@ -133,7 +133,10 @@
     "eliasson-light-2021-01",
     "zadie-smith-essays-2020-01",
     "keats-urn-01",
-    "knuth-art-2021-01"
+    "knuth-art-2021-01",
+    "nussbaum-justice-2022-01",
+    "pinker-enlightenment-2018-01",
+    "macaskill-future-2022-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -268,30 +271,12 @@
     "c5d4e408fdbfd4a767fb98431aa8fc25a6b12dd479fc7eb2e2400fe4bd4d2a9c",
     "c9241e1eafeafc43b861bcd7a97a2a85f7b49b9b951bcd914d94df4f753c827f",
     "701db430d42bbcc3010fbaf3fbad555e2122593d08b09745e88f90f8d0c9f160",
-    "3b7ab00a8a97f27f3d93c028c3042339467f40675eed0ff8e1a872d5b40161e0"
+    "3b7ab00a8a97f27f3d93c028c3042339467f40675eed0ff8e1a872d5b40161e0",
+    "b6abe56762b620561350216187e1218434a8c8671cbe21421b6b0e6dd679f7a9",
+    "4ec60167d35f121860e018e7a250369398bb76ffb9b662ffaad6b50814f8aea3",
+    "6231ff95f8498ba45b358fb5fb3dd61d5d078f77b2f95415aff4a573a0b18c74"
   ],
   "recent": [
-    {
-      "text": "دست‌های ساکت بر لبهٔ شیشه سرد می‌لغزند، گرمای نفس‌پایین در دل شب می‌چرخد و وزن لحظه را به‌هم می‌ریزد.",
-      "poem_id": "mehrjui-cinema-2020-01",
-      "author": "داریوش مهرجویی",
-      "style": "fragment",
-      "lens": "body"
-    },
-    {
-      "text": "Traverse the sun‑warmed plateau, letting each footfall untie the knots of yesterday’s expectations.",
-      "poem_id": "de-botton-school-2019-01",
-      "author": "Alain de Botton",
-      "style": "action",
-      "lens": "landscape"
-    },
-    {
-      "text": "A wilted leaf clings to a blooming branch, reminding us that moving forward can feel like holding onto the past.",
-      "poem_id": "gosling-craft-2024-01",
-      "author": "Ryan Gosling",
-      "style": "contrast",
-      "lens": "growth"
-    },
     {
       "text": "A solitary desk lamp, its filament replaced by a tiny orbiting planet, casts a vast, quiet glow that reminds the room how small certainty feels against endless curiosity.",
       "poem_id": "grant-think-2021-01",
@@ -970,6 +955,27 @@
       "author": "Donald Knuth",
       "style": "object",
       "lens": "material"
+    },
+    {
+      "text": "A sapling unfurls a fresh leaf as the afternoon light shifts, reminding that strangers' affection can sprout quietly, nurturing hope like a hidden garden.",
+      "poem_id": "nussbaum-justice-2022-01",
+      "author": "Martha C. Nussbaum",
+      "style": "time",
+      "lens": "growth"
+    },
+    {
+      "text": "A sudden rush of cold air brushes the back of my neck as neon signs flicker over cracked pavement, urging the restless feet to chase the midnight hum of the city.",
+      "poem_id": "pinker-enlightenment-2018-01",
+      "author": "Steven Pinker",
+      "style": "sensation",
+      "lens": "city"
+    },
+    {
+      "text": "A sunrise flickers across the hallway, urging each step to echo like a promise to unseen tomorrows.",
+      "poem_id": "macaskill-future-2022-01",
+      "author": "William MacAskill",
+      "style": "motion",
+      "lens": "light"
     }
   ],
   "pending": {
