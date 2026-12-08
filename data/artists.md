@@ -105,7 +105,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 98 | R.E.M | 1. Losing My Religion (Live From Into The Night On BBC Radio 1 / 1991) |
 | 99 | Zleepyfred | 1. Last Leaves of Autumn |
 | 100 | Zeynep Bastık | 1. Uslanmıyor Bu |
-| 101 | Poets of the Fall | 1. Daze |
+| 101 | Poets of the Fall | 1. Daze<br>2. You know my name |
 | 102 | Amirashkan Gholami | 1. Morgh-e Sahar |
 | 103 | Heydoo Hedayati | 1. Yaar |
 | 104 | Mara Mandeau | 1. On my own |
@@ -115,7 +115,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 108 | Cameron Whitcomb | 1. The Hard Way |
 | 109 | AiVA | 1. Jadeye Ma |
 | 110 | HIM | 1. You Are The One |
-| 111 | Opeth | 1. Ending Credits |
+| 111 | Opeth | 1. Ending Credits<br>2. Face Of Melinda (Remastered) |
 | 112 | Blackfield | 1. The Hole in Me |
 | 113 | Stephen Wilson Jr | 1. "I'm A Song" (Live at the Print Shop) |
 | 114 | Marie Denis | 1. Willow |
@@ -162,3 +162,5 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 155 | Warhaus | 1. Love's A Stranger |
 | 156 | Palaye Royale | 1. Fever Dream<br>2. Oblivion |
 | 157 | Pomplamoose | 1. Lovefool |
+| 158 | Jonathan Coulton | 1. Baby Got Back |
+| 159 | jamie duffy | 1. Goodnight |

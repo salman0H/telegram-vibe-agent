@@ -619,7 +619,8 @@
   {
     "artist": "Poets of the Fall",
     "tracks": [
-      "Daze"
+      "Daze",
+      "You know my name"
     ]
   },
   {
@@ -679,7 +680,8 @@
   {
     "artist": "Opeth",
     "tracks": [
-      "Ending Credits"
+      "Ending Credits",
+      "Face Of Melinda (Remastered)"
     ]
   },
   {
@@ -957,6 +959,18 @@
     "artist": "Pomplamoose",
     "tracks": [
       "Lovefool"
+    ]
+  },
+  {
+    "artist": "Jonathan Coulton",
+    "tracks": [
+      "Baby Got Back"
+    ]
+  },
+  {
+    "artist": "jamie duffy",
+    "tracks": [
+      "Goodnight"
     ]
   }
 ]
