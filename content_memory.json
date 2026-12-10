@@ -141,7 +141,8 @@
     "kaufman-antkind-2020-01",
     "sinek-infinite-2019-01",
     "roset-factfulness-2018-01",
-    "ginsburg-legacy-2019-01"
+    "ginsburg-legacy-2019-01",
+    "miyazaki-boy-2023-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -284,16 +285,10 @@
     "341c7998307937f042d0ced24de5ad72ac1809bcce4710e96548422fbdc478f6",
     "b1354b5aece1b9ab5c84065f519f645c26f7bebf1eb394636c2364245a1bbc5a",
     "aa71eaa14fe1a667067560b40cfd01403409f261b90a971dd175ac0229bbd10c",
-    "b328f81632a3a08be6f53d432f667804d3ffef1afdc4089dd8a1c44560244cc4"
+    "b328f81632a3a08be6f53d432f667804d3ffef1afdc4089dd8a1c44560244cc4",
+    "7530f2717c92686c6bc29f0513c366d02ae6729fbbd9bc053d83610ae4232144"
   ],
   "recent": [
-    {
-      "text": "A breath cools the night‑air, then a faint warmth lingers as the streetlights flicker, reminding the skin that even fleeting kindness can stretch a moment longer.",
-      "poem_id": "bregman-humankind-2020-01",
-      "author": "Rutger Bregman",
-      "style": "time",
-      "lens": "body"
-    },
     {
       "text": "A neon ripple slides across the pavement, each pulse echoing a heartbeat that remembers a smile now distant, turning the street into a fleeting runway of lingering warmth.",
       "poem_id": "adichie-grief-2021-01",
@@ -986,6 +981,13 @@
       "author": "Ruth Bader Ginsburg",
       "style": "fragment",
       "lens": "space"
+    },
+    {
+      "text": "A rusted compass spins wildly, its needle suddenly blooming into a thin line of sunrise across the endless desert, mapping hope where the dunes once swallowed every footstep.",
+      "poem_id": "miyazaki-boy-2023-01",
+      "author": "Hayao Miyazaki",
+      "style": "object",
+      "lens": "landscape"
     }
   ],
   "pending": {
