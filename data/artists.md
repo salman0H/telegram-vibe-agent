@@ -165,3 +165,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 158 | Jonathan Coulton | 1. Baby Got Back |
 | 159 | jamie duffy | 1. Goodnight |
 | 160 | Riversea | 1. Blasphemy |
+| 161 | The Doors | 1. Shaman's Blues |
+| 162 | Yoko Kikuchi | 1. Prélude, Op. 11 No. 1 |
+| 163 | Patchwork Inc | 1. Last Forever |
+| 164 | Leito, Onedam | 1. Khakestar |
