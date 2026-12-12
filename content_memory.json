@@ -146,7 +146,8 @@
     "igg-disney-leadership-2019-01",
     "kleon-keepgoing-2019-01",
     "bale-craft-2019-01",
-    "byron-beauty-04"
+    "byron-beauty-04",
+    "dickinson-314-06"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -294,16 +295,10 @@
     "ec6b426c28adf09b846b1ce3bdb2f4a0ad32cd414c3a82cadafca59d9451c217",
     "6e246748cf4f813039507cf9d85f8c8b76b88edb9dbbcbb563a48aac85794ece",
     "66231d6d37e9d9b1ceaa41827b588f919da89fc88301d2132c01b78b800c529f",
-    "abd06264eb511cb9e2cc51876066b8ce3f65d56ae1cf1d3bcb56af5633ddcbeb"
+    "abd06264eb511cb9e2cc51876066b8ce3f65d56ae1cf1d3bcb56af5633ddcbeb",
+    "b6da899825e58cec4232e5d9a910e9e54f04c9d5c42591192dac3efcfcd3ff34"
   ],
   "recent": [
-    {
-      "text": "A sunrise glints off a rusted car hood, while the dashboard clock stubbornly reads midnight, reminding the road that hope and habit travel side by side.",
-      "poem_id": "washington-craft-2017-01",
-      "author": "Denzel Washington",
-      "style": "contrast",
-      "lens": "light"
-    },
     {
       "text": "Burst through cracked soil, new shoots thrust upward, each ring of the growing stem echoing the relentless pull of a chain that binds yet fuels relentless ascent.",
       "poem_id": "goodall-hope-2021-01",
@@ -996,6 +991,13 @@
       "author": "Lord Byron",
       "style": "fragment",
       "lens": "city"
+    },
+    {
+      "text": "If you were a sheet of stained glass, the light would still find its way through the cracks you left behind.",
+      "poem_id": "dickinson-314-06",
+      "author": "Emily Dickinson",
+      "style": "address",
+      "lens": "material"
     }
   ],
   "pending": {
