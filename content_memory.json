@@ -150,7 +150,8 @@
     "dickinson-314-06",
     "ive-design-2022-01",
     "hopper-legacy-modern-01",
-    "poe-dream-04"
+    "poe-dream-04",
+    "chalamet-craft-2024-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -302,16 +303,10 @@
     "b6da899825e58cec4232e5d9a910e9e54f04c9d5c42591192dac3efcfcd3ff34",
     "c94c03ad49bdefa3fd93c62e05786d6e24cef193719b420f8b10e3af82e6f755",
     "7fd2884751da0cca9af068be16c743b19a1d60a20b89606b6ddeafaf9013c8e6",
-    "309eaf9a195aa5bc4f8de5b0a6b19f84c2e163f5c2be141059271f2fdc7d8308"
+    "309eaf9a195aa5bc4f8de5b0a6b19f84c2e163f5c2be141059271f2fdc7d8308",
+    "0f6eed5e85302f90dbcbd996c00e4283892d352ebfa031d0037fa6bcf23c314e"
   ],
   "recent": [
-    {
-      "text": "A coffee mug catches a sudden amber gleam, as if sunrise slipped through its handle.",
-      "poem_id": "haig-midnight-2020-01",
-      "author": "Matt Haig",
-      "style": "object",
-      "lens": "light"
-    },
     {
       "text": "Bridge distant horizons with a pulse that stitches strangers together across the night‑lit dunes.",
       "poem_id": "ishiguro-nobel-2017-01",
@@ -1004,6 +999,13 @@
       "author": "Edgar Allan Poe",
       "style": "fragment",
       "lens": "city"
+    },
+    {
+      "text": "Electric tingles crawl up the forearm as the endless highway unfurls, each mile a silent challenge that sharpens focus like a blade honed on distant cliffs.",
+      "poem_id": "chalamet-craft-2024-01",
+      "author": "Timothée Chalamet",
+      "style": "sensation",
+      "lens": "landscape"
     }
   ],
   "pending": {
