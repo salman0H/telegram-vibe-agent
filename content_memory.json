@@ -149,7 +149,8 @@
     "byron-beauty-04",
     "dickinson-314-06",
     "ive-design-2022-01",
-    "hopper-legacy-modern-01"
+    "hopper-legacy-modern-01",
+    "poe-dream-04"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -300,16 +301,10 @@
     "abd06264eb511cb9e2cc51876066b8ce3f65d56ae1cf1d3bcb56af5633ddcbeb",
     "b6da899825e58cec4232e5d9a910e9e54f04c9d5c42591192dac3efcfcd3ff34",
     "c94c03ad49bdefa3fd93c62e05786d6e24cef193719b420f8b10e3af82e6f755",
-    "7fd2884751da0cca9af068be16c743b19a1d60a20b89606b6ddeafaf9013c8e6"
+    "7fd2884751da0cca9af068be16c743b19a1d60a20b89606b6ddeafaf9013c8e6",
+    "309eaf9a195aa5bc4f8de5b0a6b19f84c2e163f5c2be141059271f2fdc7d8308"
   ],
   "recent": [
-    {
-      "text": "A thin glass pane gathers a fleeting line of dew, marking night’s breath fading into dawn’s sigh, as if the surface heeds an inner urge to awaken.",
-      "poem_id": "smith-patti-devotion-2017-01",
-      "author": "Patti Smith",
-      "style": "time",
-      "lens": "material"
-    },
     {
       "text": "A coffee mug catches a sudden amber gleam, as if sunrise slipped through its handle.",
       "poem_id": "haig-midnight-2020-01",
@@ -1002,6 +997,13 @@
       "author": "Fei-Fei Li",
       "style": "action",
       "lens": "light"
+    },
+    {
+      "text": "A midnight tram rattles past a shuttered bakery, its neon flicker a reminder that the city's promises can vanish as quickly as a breath, then the lights resolve into sunrise.",
+      "poem_id": "poe-dream-04",
+      "author": "Edgar Allan Poe",
+      "style": "fragment",
+      "lens": "city"
     }
   ],
   "pending": {
