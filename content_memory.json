@@ -153,7 +153,9 @@
     "poe-dream-04",
     "chalamet-craft-2024-01",
     "quan-oscar-2023-01",
-    "zaki-war-2019-01"
+    "zaki-war-2019-01",
+    "stuart-shuggie-2020-01",
+    "godin-practice-2020-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -308,23 +310,11 @@
     "309eaf9a195aa5bc4f8de5b0a6b19f84c2e163f5c2be141059271f2fdc7d8308",
     "0f6eed5e85302f90dbcbd996c00e4283892d352ebfa031d0037fa6bcf23c314e",
     "b63ec21d9b5647e4952fd0a7905cd2178eee3ebd1909b2d21bdb2f2df542f524",
-    "d0f669315cf68768e48e90a6bf834ea1943c3b7576b08b6c5501e4a7af059863"
+    "d0f669315cf68768e48e90a6bf834ea1943c3b7576b08b6c5501e4a7af059863",
+    "905a768501491f3aeebe0089b9101e79a2ba49c92818d58b5d669543c016a8a8",
+    "c4d0e3ca7036a2893872da6800f7032e5bf4961b849d433dab99f946a88ce044"
   ],
   "recent": [
-    {
-      "text": "A single cherry seed cracks the soil of a balcony garden, nudging a vine to unfurl as the city hum fades into the promise of spring.",
-      "poem_id": "chouinard-earth-2022-01",
-      "author": "Yvon Chouinard",
-      "style": "fragment",
-      "lens": "growth"
-    },
-    {
-      "text": "You, like a torn page that keeps rewinding to the same line, seem to linger in the glass of my thoughts.",
-      "poem_id": "hawke-creativity-2021-01",
-      "author": "Ethan Hawke",
-      "style": "address",
-      "lens": "material"
-    },
     {
       "text": "A chipped teacup suddenly hums with the distant echo of a forgotten laugh, reminding the room that partings are only pauses.",
       "poem_id": "cumberbatch-letters-2021-01",
@@ -1010,6 +1000,20 @@
       "author": "Jamil Zaki",
       "style": "address",
       "lens": "growth"
+    },
+    {
+      "text": "In a quiet hallway, the pulse of a single footstep stretches across the empty floor, carrying a steady promise that love lingers even when the walls echo alone.",
+      "poem_id": "stuart-shuggie-2020-01",
+      "author": "Douglas Stuart",
+      "style": "motion",
+      "lens": "space"
+    },
+    {
+      "text": "A subtle shiver crawls up your forearm, like a thin sheet of metal flexing under a sudden draft, each ripple urging the hand to trace unseen patterns across the air.",
+      "poem_id": "godin-practice-2020-01",
+      "author": "Seth Godin",
+      "style": "sensation",
+      "lens": "material"
     }
   ],
   "pending": {
