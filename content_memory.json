@@ -152,7 +152,8 @@
     "hopper-legacy-modern-01",
     "poe-dream-04",
     "chalamet-craft-2024-01",
-    "quan-oscar-2023-01"
+    "quan-oscar-2023-01",
+    "zaki-war-2019-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -306,16 +307,10 @@
     "7fd2884751da0cca9af068be16c743b19a1d60a20b89606b6ddeafaf9013c8e6",
     "309eaf9a195aa5bc4f8de5b0a6b19f84c2e163f5c2be141059271f2fdc7d8308",
     "0f6eed5e85302f90dbcbd996c00e4283892d352ebfa031d0037fa6bcf23c314e",
-    "b63ec21d9b5647e4952fd0a7905cd2178eee3ebd1909b2d21bdb2f2df542f524"
+    "b63ec21d9b5647e4952fd0a7905cd2178eee3ebd1909b2d21bdb2f2df542f524",
+    "d0f669315cf68768e48e90a6bf834ea1943c3b7576b08b6c5501e4a7af059863"
   ],
   "recent": [
-    {
-      "text": "A cool hand rests on a warm throat, the weight of silence breathing into a rhythm that feels both feather and stone.",
-      "poem_id": "dickinson-632-02",
-      "author": "Emily Dickinson",
-      "style": "contrast",
-      "lens": "body"
-    },
     {
       "text": "A single cherry seed cracks the soil of a balcony garden, nudging a vine to unfurl as the city hum fades into the promise of spring.",
       "poem_id": "chouinard-earth-2022-01",
@@ -1008,6 +1003,13 @@
       "author": "Ke Huy Quan",
       "style": "object",
       "lens": "domestic"
+    },
+    {
+      "text": "I watch the garden you left behind, its vines reaching for spring as if remembering the rhythm you once set.",
+      "poem_id": "zaki-war-2019-01",
+      "author": "Jamil Zaki",
+      "style": "address",
+      "lens": "growth"
     }
   ],
   "pending": {
