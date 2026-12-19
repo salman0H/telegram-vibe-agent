@@ -159,7 +159,10 @@
     "hopkins-time-2020-01",
     "hanh-silence-2015-01",
     "amodei-machines-2024-01",
-    "acemoglu-nations-2024-01"
+    "acemoglu-nations-2024-01",
+    "weiwei-humanity-2018-01",
+    "shelley-ozymandias-04",
+    "peele-art-2022-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -320,30 +323,12 @@
     "ef753ba6f7e6602a505de594d789cfa62a712f185091e0988520e7b53f985d57",
     "c7bc461f70c1202b38ad57de1081d7b999dd0eedfd4b36d0e2ba3cfc11c995d2",
     "ffe41c56941e9ceb3c8b42bd4c4bbc1df7cf6c9774130a6e8b85902fc3f4bc54",
-    "aa0331ba8a8116a40b2db8f2ee30ddf3f798dea0f811a8dfe7054a65ad60d315"
+    "aa0331ba8a8116a40b2db8f2ee30ddf3f798dea0f811a8dfe7054a65ad60d315",
+    "11d4422c185bdb73bd4814cd24538f760f15ce26b80bfce3c5ccd32757764ce3",
+    "57a5dc04ebaec5118f9b293d3a41f166d88f16d55461db8d03f8fd4a6b878011",
+    "3a59d39875c5e57383817b12284b232ee183b50305127cc1f2b9577cffff2150"
   ],
   "recent": [
-    {
-      "text": "در اتاقی که نور خورشید از پنجره خیس می‌گذرد، صندلی خالی‌ات به‌مانند سایه‌ایست که هنوز انتظار قدم‌های تو را می‌کشد.",
-      "poem_id": "rumi-m1-62-02",
-      "author": "مولانا",
-      "style": "address",
-      "lens": "space"
-    },
-    {
-      "text": "A single leaf unfurls its green, then catches an amber edge as the afternoon drifts, hinting that each note can plant a new root in the listener's day.",
-      "poem_id": "frost-woods-02",
-      "author": "Robert Frost",
-      "style": "time",
-      "lens": "growth"
-    },
-    {
-      "text": "A sudden amber glare bounces off the cracked mirror, turning stubborn shadows into a restless pulse that invites the room to listen.",
-      "poem_id": "nadella-hitrefresh-2017-01",
-      "author": "Satya Nadella",
-      "style": "fragment",
-      "lens": "light"
-    },
     {
       "text": "Warm breath brushes the back of a hand, like the first step on a cold stone bridge that stirs quiet daring.",
       "poem_id": "portman-harvard-2015-01",
@@ -1022,6 +1007,27 @@
       "author": "Daron Acemoglu",
       "style": "action",
       "lens": "body"
+    },
+    {
+      "text": "A lone seed cracks the concrete, stretching its roots toward the night sky, each silent push echoing a quiet claim that every small defiance nurtures a broader dignity.",
+      "poem_id": "weiwei-humanity-2018-01",
+      "author": "Ai Weiwei",
+      "style": "motion",
+      "lens": "growth"
+    },
+    {
+      "text": "A half‑filled mug cools on the kitchen counter, its quiet steam marking the minutes you left, while the room holds its breath for the trace of your laugh.",
+      "poem_id": "shelley-ozymandias-04",
+      "author": "Percy Bysshe Shelley",
+      "style": "address",
+      "lens": "domestic"
+    },
+    {
+      "text": "A low vibration thrums through my ribs, echoing across a barren ridge where the wind carves the horizon, urging the mind to drop its glittering distractions and heed the stark, unfiltered expanse.",
+      "poem_id": "peele-art-2022-01",
+      "author": "Jordan Peele",
+      "style": "sensation",
+      "lens": "landscape"
     }
   ],
   "pending": {
