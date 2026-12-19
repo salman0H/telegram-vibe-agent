@@ -155,7 +155,11 @@
     "quan-oscar-2023-01",
     "zaki-war-2019-01",
     "stuart-shuggie-2020-01",
-    "godin-practice-2020-01"
+    "godin-practice-2020-01",
+    "hopkins-time-2020-01",
+    "hanh-silence-2015-01",
+    "amodei-machines-2024-01",
+    "acemoglu-nations-2024-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -312,37 +316,13 @@
     "b63ec21d9b5647e4952fd0a7905cd2178eee3ebd1909b2d21bdb2f2df542f524",
     "d0f669315cf68768e48e90a6bf834ea1943c3b7576b08b6c5501e4a7af059863",
     "905a768501491f3aeebe0089b9101e79a2ba49c92818d58b5d669543c016a8a8",
-    "c4d0e3ca7036a2893872da6800f7032e5bf4961b849d433dab99f946a88ce044"
+    "c4d0e3ca7036a2893872da6800f7032e5bf4961b849d433dab99f946a88ce044",
+    "ef753ba6f7e6602a505de594d789cfa62a712f185091e0988520e7b53f985d57",
+    "c7bc461f70c1202b38ad57de1081d7b999dd0eedfd4b36d0e2ba3cfc11c995d2",
+    "ffe41c56941e9ceb3c8b42bd4c4bbc1df7cf6c9774130a6e8b85902fc3f4bc54",
+    "aa0331ba8a8116a40b2db8f2ee30ddf3f798dea0f811a8dfe7054a65ad60d315"
   ],
   "recent": [
-    {
-      "text": "A chipped teacup suddenly hums with the distant echo of a forgotten laugh, reminding the room that partings are only pauses.",
-      "poem_id": "cumberbatch-letters-2021-01",
-      "author": "Benedict Cumberbatch",
-      "style": "object",
-      "lens": "domestic"
-    },
-    {
-      "text": "A fingertip feels the coffee mug’s surface cool then warm as the sunrise slides across the kitchen, each second a gentle rise of heat that marks the day’s quiet turning.",
-      "poem_id": "taniguchi-solitude-2017-01",
-      "author": "Jiro Taniguchi",
-      "style": "time",
-      "lens": "body"
-    },
-    {
-      "text": "Neon amber flickers across the highway, each pulse a fleeting promise that the night will still answer tomorrow's call.",
-      "poem_id": "atwood-burning-2022-01",
-      "author": "Margaret Atwood",
-      "style": "motion",
-      "lens": "light"
-    },
-    {
-      "text": "Navigate the rain‑slick alley, each step a promise to carry another's hope toward the distant neon horizon.",
-      "poem_id": "morrison-source-2019-01",
-      "author": "Toni Morrison",
-      "style": "action",
-      "lens": "city"
-    },
     {
       "text": "در اتاقی که نور خورشید از پنجره خیس می‌گذرد، صندلی خالی‌ات به‌مانند سایه‌ایست که هنوز انتظار قدم‌های تو را می‌کشد.",
       "poem_id": "rumi-m1-62-02",
@@ -1014,6 +994,34 @@
       "author": "Seth Godin",
       "style": "sensation",
       "lens": "material"
+    },
+    {
+      "text": "A lone streetlight flickers over cracked pavement, marking each step as a small surrender to the night’s unhurried rhythm.",
+      "poem_id": "hopkins-time-2020-01",
+      "author": "Anthony Hopkins",
+      "style": "fragment",
+      "lens": "city"
+    },
+    {
+      "text": "Beyond the far ridge, a restless wind carries the echo of a voice you left behind, urging the empty highway to keep moving toward a sunrise you never saw.",
+      "poem_id": "hanh-silence-2015-01",
+      "author": "Thich Nhat Hanh",
+      "style": "address",
+      "lens": "landscape"
+    },
+    {
+      "text": "A neon sign flickers from amber to soft teal as the night deepens, marking the moment the chorus catches the first breath of sunrise.",
+      "poem_id": "amodei-machines-2024-01",
+      "author": "Dario Amodei",
+      "style": "time",
+      "lens": "light"
+    },
+    {
+      "text": "Lift your pulse as the floor vibrates, feeling each beat lift the weight of doubt, like a crowd of hidden hands nudging you toward a freer rhythm.",
+      "poem_id": "acemoglu-nations-2024-01",
+      "author": "Daron Acemoglu",
+      "style": "action",
+      "lens": "body"
     }
   ],
   "pending": {
