@@ -162,7 +162,11 @@
     "acemoglu-nations-2024-01",
     "weiwei-humanity-2018-01",
     "shelley-ozymandias-04",
-    "peele-art-2022-01"
+    "peele-art-2022-01",
+    "ferdowsi-shahnameh-06",
+    "lecun-science-2023-01",
+    "sanai-hadighe-02",
+    "ebtehaj-sayeh-2020-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -326,37 +330,13 @@
     "aa0331ba8a8116a40b2db8f2ee30ddf3f798dea0f811a8dfe7054a65ad60d315",
     "11d4422c185bdb73bd4814cd24538f760f15ce26b80bfce3c5ccd32757764ce3",
     "57a5dc04ebaec5118f9b293d3a41f166d88f16d55461db8d03f8fd4a6b878011",
-    "3a59d39875c5e57383817b12284b232ee183b50305127cc1f2b9577cffff2150"
+    "3a59d39875c5e57383817b12284b232ee183b50305127cc1f2b9577cffff2150",
+    "7093aae592b53d11f993d528f94d9d369e72058850496af1d1dd01a199f67630",
+    "0175d13b8b4da96342368b25426ce28a9c9c2a8298538d23298793a233644bb1",
+    "e3737f90904ae58c6f8fedeceb40bde72773115d5dd3b59398c96c06de4901c8",
+    "8b39d6dae61343677fa269da879779e2c92259204d7e607b46c2036f7599a459"
   ],
   "recent": [
-    {
-      "text": "Warm breath brushes the back of a hand, like the first step on a cold stone bridge that stirs quiet daring.",
-      "poem_id": "portman-harvard-2015-01",
-      "author": "Natalie Portman",
-      "style": "motion",
-      "lens": "body"
-    },
-    {
-      "text": "Launch across the endless dunes of starlight, each footfall a quiet claim of self against the vast, indifferent horizon.",
-      "poem_id": "jenkins-moonlight-2016-01",
-      "author": "Barry Jenkins",
-      "style": "action",
-      "lens": "landscape"
-    },
-    {
-      "text": "A rusted fire hydrant cradles a wilted paper crane, while a passing bus glides past, oblivious to the fragile hope tucked into the pavement.",
-      "poem_id": "cuaron-roma-2018-01",
-      "author": "Alfonso Cuarón",
-      "style": "contrast",
-      "lens": "city"
-    },
-    {
-      "text": "A sapling pushes through thawing soil, its tender limbs tracing the curve of a sunrise that promises unseen valleys beyond the ridge.",
-      "poem_id": "tennyson-ulysses-02",
-      "author": "Alfred, Lord Tennyson",
-      "style": "fragment",
-      "lens": "growth"
-    },
     {
       "text": "The favorite mug sits untouched, its rim catching the morning light, as if waiting for a conversation that never returns.",
       "poem_id": "coel-bafta-2021-01",
@@ -1028,6 +1008,34 @@
       "author": "Jordan Peele",
       "style": "sensation",
       "lens": "landscape"
+    },
+    {
+      "text": "می‌کوبد شیشه‌ی خیسِ صبح، رقصی تلخ و شیرین از نور و سایه که انتظار را در رگه‌های نقره‌ای می‌نگارد.",
+      "poem_id": "ferdowsi-shahnameh-06",
+      "author": "فردوسی",
+      "style": "action",
+      "lens": "material"
+    },
+    {
+      "text": "A quiet room expands like a transparent vault, each breath of air carrying a shared secret that stretches beyond its walls, until the silence itself feels like an open horizon.",
+      "poem_id": "lecun-science-2023-01",
+      "author": "Yann LeCun",
+      "style": "fragment",
+      "lens": "space"
+    },
+    {
+      "text": "نفس سردی که بر شانه‌ات می‌لغزد، همچون قطره‌ای که از سنگ سرد می‌چکد، وزن لحظه‌ای را به رگ‌ها می‌نهد.",
+      "poem_id": "sanai-hadighe-02",
+      "author": "سنایی",
+      "style": "motion",
+      "lens": "body"
+    },
+    {
+      "text": "مه صبح از کوچه عقب می‌نشست و نقاشی تازه‌ای بر دیوار ظاهر می‌شود که به رهگذران وعدهٔ آرامی از همراهی می‌دهد.",
+      "poem_id": "ebtehaj-sayeh-2020-01",
+      "author": "هوشنگ ابتهاج (سایه)",
+      "style": "time",
+      "lens": "city"
     }
   ],
   "pending": {

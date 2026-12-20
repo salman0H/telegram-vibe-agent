@@ -184,3 +184,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 177 | Everyone You Know | 1. She Don't Dance |
 | 178 | 21 Savage | 1. redrum |
 | 179 | Slash | 1. Anastasia |
+| 180 | Viguen | 1. Faryaade Entezaar |
+| 181 | Good Neighbours | 1. Home (soft version) |
+| 182 | آرتوش | 1. بوسه بر لب های خونین |
+| 183 | ONEDAM | 1. Darde Man |
