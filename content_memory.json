@@ -166,7 +166,8 @@
     "ferdowsi-shahnameh-06",
     "lecun-science-2023-01",
     "sanai-hadighe-02",
-    "ebtehaj-sayeh-2020-01"
+    "ebtehaj-sayeh-2020-01",
+    "bong-oscar-2020-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -334,16 +335,10 @@
     "7093aae592b53d11f993d528f94d9d369e72058850496af1d1dd01a199f67630",
     "0175d13b8b4da96342368b25426ce28a9c9c2a8298538d23298793a233644bb1",
     "e3737f90904ae58c6f8fedeceb40bde72773115d5dd3b59398c96c06de4901c8",
-    "8b39d6dae61343677fa269da879779e2c92259204d7e607b46c2036f7599a459"
+    "8b39d6dae61343677fa269da879779e2c92259204d7e607b46c2036f7599a459",
+    "d0a128133b92757e2530c9a7ed8d4fe86ca4f23c68af0a7e741da18862385566"
   ],
   "recent": [
-    {
-      "text": "The favorite mug sits untouched, its rim catching the morning light, as if waiting for a conversation that never returns.",
-      "poem_id": "coel-bafta-2021-01",
-      "author": "Michaela Coel",
-      "style": "address",
-      "lens": "domestic"
-    },
     {
       "text": "A weathered compass, its needle suddenly pointing toward a distant meadow of silver birches, maps the quiet yearning of a simple melody.",
       "poem_id": "mcadams-presence-2023-01",
@@ -1036,6 +1031,13 @@
       "author": "هوشنگ ابتهاج (سایه)",
       "style": "time",
       "lens": "city"
+    },
+    {
+      "text": "Fold a silver paper crane, its wings catching the faint glow of neon, as the chorus lifts you beyond borders and into a shared story.",
+      "poem_id": "bong-oscar-2020-01",
+      "author": "Bong Joon-ho",
+      "style": "action",
+      "lens": "material"
     }
   ],
   "pending": {
