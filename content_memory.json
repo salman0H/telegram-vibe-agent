@@ -167,7 +167,11 @@
     "lecun-science-2023-01",
     "sanai-hadighe-02",
     "ebtehaj-sayeh-2020-01",
-    "bong-oscar-2020-01"
+    "bong-oscar-2020-01",
+    "frost-road-03",
+    "khayyam-rubai-20-01",
+    "shafak-island-2021-01",
+    "harvey-orbital-2023-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -336,37 +340,13 @@
     "0175d13b8b4da96342368b25426ce28a9c9c2a8298538d23298793a233644bb1",
     "e3737f90904ae58c6f8fedeceb40bde72773115d5dd3b59398c96c06de4901c8",
     "8b39d6dae61343677fa269da879779e2c92259204d7e607b46c2036f7599a459",
-    "d0a128133b92757e2530c9a7ed8d4fe86ca4f23c68af0a7e741da18862385566"
+    "d0a128133b92757e2530c9a7ed8d4fe86ca4f23c68af0a7e741da18862385566",
+    "1d746204a0ec49e9356ec5528764210613129e47e666f5171af2433eccaf1c5f",
+    "1232ddb6bf424494a550b4d9734d5314ded7afd98983affdc9512dfc3279c175",
+    "6e6806220b84b8433a7e20b0a215582ac401c75d7dc7843576ce4f7ef09aac46",
+    "ec40c5f53c626934cb84b9c86237943f814ed57b636f85ba64a017c6d208dda4"
   ],
   "recent": [
-    {
-      "text": "A weathered compass, its needle suddenly pointing toward a distant meadow of silver birches, maps the quiet yearning of a simple melody.",
-      "poem_id": "mcadams-presence-2023-01",
-      "author": "Rachel McAdams",
-      "style": "object",
-      "lens": "landscape"
-    },
-    {
-      "text": "Fold a thin sheet of glass over a whisper of wind, letting its crisp fracture echo the quiet yearning of distant horizons.",
-      "poem_id": "ishiguro-klara-2021-01",
-      "author": "Kazuo Ishiguro",
-      "style": "action",
-      "lens": "material"
-    },
-    {
-      "text": "A traffic light flickers from red to amber, marking the moment a lone commuter steps onto the sidewalk, as the city exhales a quiet promise.",
-      "poem_id": "abramovic-presence-2020-01",
-      "author": "Marina Abramović",
-      "style": "time",
-      "lens": "city"
-    },
-    {
-      "text": "A lone speaker in a cavernous hall watches the last echo fade, as the weight of silent treaties collapses into dust, and the room finally exhales.",
-      "poem_id": "murphy-oscar-2024-01",
-      "author": "Cillian Murphy",
-      "style": "fragment",
-      "lens": "space"
-    },
     {
       "text": "A sapphire lamp flickers against a cracked floor, while a single note steadies the darkness like a lighthouse catching a wavering tide.",
       "poem_id": "keats-urn-02",
@@ -1038,6 +1018,34 @@
       "author": "Bong Joon-ho",
       "style": "action",
       "lens": "material"
+    },
+    {
+      "text": "Beyond the silent hallway, the window watches your silhouette linger in the stillness of an unfilled room.",
+      "poem_id": "frost-road-03",
+      "author": "Robert Frost",
+      "style": "address",
+      "lens": "space"
+    },
+    {
+      "text": "یک فنجان چای که بخارش به ریشه‌های سبز تبدیل می‌شود، هر قطره را به رشد یک شاخهٔ نو می‌کشاند.",
+      "poem_id": "khayyam-rubai-20-01",
+      "author": "خیام",
+      "style": "object",
+      "lens": "growth"
+    },
+    {
+      "text": "A cracked sidewalk tile shifts under a passing shoe, revealing a fresh crack that widens like a whispered secret finally spoken.",
+      "poem_id": "shafak-island-2021-01",
+      "author": "Elif Shafak",
+      "style": "time",
+      "lens": "city"
+    },
+    {
+      "text": "A solitary violin note drifts over a distant meadow, while a distant mountain silhouette reflects the same hush, merging far‑away silence with the intimacy of a single breath.",
+      "poem_id": "harvey-orbital-2023-01",
+      "author": "Samantha Harvey",
+      "style": "contrast",
+      "lens": "landscape"
     }
   ],
   "pending": {

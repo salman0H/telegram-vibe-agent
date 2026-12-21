@@ -92,7 +92,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 85 | The D-Day Darlings | 1. We'll Meet Again |
 | 86 | Post Malone | 1. Hollywood's Bleeding<br>2. Take What You Want |
 | 87 | Ludwig Goransson | 1. Odysseus |
-| 88 | Farhad Mehrad | 1. Yesterday When I Was Young<br>2. Khab Dar Bidari |
+| 88 | Farhad Mehrad | 1. Yesterday When I Was Young<br>2. Khab Dar Bidari<br>3. Windmills of Your Mind (Live in Tehran, 1998) |
 | 89 | Barbara Dane | 1. Crazy Blues |
 | 90 | dariush &amp; mehdi | 1. تو ایرانیم دیگه ... |
 | 91 | Ханс Циммер | 1. S.T.A.Y. |
@@ -188,3 +188,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 181 | Good Neighbours | 1. Home (soft version) |
 | 182 | آرتوش | 1. بوسه بر لب های خونین |
 | 183 | ONEDAM | 1. Darde Man |
+| 184 | Marie Awadis | 1. Awadis: Étude No. 8: Through the Window |
+| 185 | Bastian Verte | 1. Never Forget Me |
+| 186 | Chad Lawson | 1. fields of forever (sleep rework) |
+| 187 | Owdez | 1. Peydasho |
