@@ -172,7 +172,8 @@
     "khayyam-rubai-20-01",
     "shafak-island-2021-01",
     "harvey-orbital-2023-01",
-    "ferdowsi-modern-reading-2022-01"
+    "ferdowsi-modern-reading-2022-01",
+    "kashfi-persian-lit-2020-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -346,16 +347,10 @@
     "1232ddb6bf424494a550b4d9734d5314ded7afd98983affdc9512dfc3279c175",
     "6e6806220b84b8433a7e20b0a215582ac401c75d7dc7843576ce4f7ef09aac46",
     "ec40c5f53c626934cb84b9c86237943f814ed57b636f85ba64a017c6d208dda4",
-    "b92a06086cf0242e3b1a92b484ac924a83c0a554231969dc673ae1fcd6df188f"
+    "b92a06086cf0242e3b1a92b484ac924a83c0a554231969dc673ae1fcd6df188f",
+    "a32c6a70b687ab650680269745585fdaff16577f463224125f5a8810f4c4ccb8"
   ],
   "recent": [
-    {
-      "text": "A cracked teacup, its rim suddenly mirroring a far‑off canyon bathed in amber light, holds the quiet surrender of a chorus that questions belief.",
-      "poem_id": "byron-beauty-01",
-      "author": "Lord Byron",
-      "style": "object",
-      "lens": "landscape"
-    },
     {
       "text": "A single amber leaf slips from a torn notebook page, its edge curling as the afternoon light thins, marking the quiet turn of the season.",
       "poem_id": "celine-song-pastlives-2023-01",
@@ -1048,6 +1043,13 @@
       "author": "سجاد آیدانلو",
       "style": "action",
       "lens": "light"
+    },
+    {
+      "text": "به تو که در میان شاخه‌های پوشیده‌ازبرف، ریشه‌های زمستان را می‌پروری، می‌گویم که هر برگی که می‌افتد، یادآور قدم‌های آینده است.",
+      "poem_id": "kashfi-persian-lit-2020-01",
+      "author": "بلقیس سلیمانی",
+      "style": "address",
+      "lens": "growth"
     }
   ],
   "pending": {
