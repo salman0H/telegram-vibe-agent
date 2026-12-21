@@ -171,7 +171,8 @@
     "frost-road-03",
     "khayyam-rubai-20-01",
     "shafak-island-2021-01",
-    "harvey-orbital-2023-01"
+    "harvey-orbital-2023-01",
+    "ferdowsi-modern-reading-2022-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -344,16 +345,10 @@
     "1d746204a0ec49e9356ec5528764210613129e47e666f5171af2433eccaf1c5f",
     "1232ddb6bf424494a550b4d9734d5314ded7afd98983affdc9512dfc3279c175",
     "6e6806220b84b8433a7e20b0a215582ac401c75d7dc7843576ce4f7ef09aac46",
-    "ec40c5f53c626934cb84b9c86237943f814ed57b636f85ba64a017c6d208dda4"
+    "ec40c5f53c626934cb84b9c86237943f814ed57b636f85ba64a017c6d208dda4",
+    "b92a06086cf0242e3b1a92b484ac924a83c0a554231969dc673ae1fcd6df188f"
   ],
   "recent": [
-    {
-      "text": "A sapphire lamp flickers against a cracked floor, while a single note steadies the darkness like a lighthouse catching a wavering tide.",
-      "poem_id": "keats-urn-02",
-      "author": "John Keats",
-      "style": "contrast",
-      "lens": "light"
-    },
     {
       "text": "A cracked teacup, its rim suddenly mirroring a far‑off canyon bathed in amber light, holds the quiet surrender of a chorus that questions belief.",
       "poem_id": "byron-beauty-01",
@@ -1046,6 +1041,13 @@
       "author": "Samantha Harvey",
       "style": "contrast",
       "lens": "landscape"
+    },
+    {
+      "text": "پاشید نور زردآبی بر سطح آب، همانند یادآوری لحظه‌ای که قدرت زودگذر است و عدالت در انعکاس می‌درخشد.",
+      "poem_id": "ferdowsi-modern-reading-2022-01",
+      "author": "سجاد آیدانلو",
+      "style": "action",
+      "lens": "light"
     }
   ],
   "pending": {
