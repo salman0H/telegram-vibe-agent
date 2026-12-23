@@ -173,7 +173,8 @@
     "shafak-island-2021-01",
     "harvey-orbital-2023-01",
     "ferdowsi-modern-reading-2022-01",
-    "kashfi-persian-lit-2020-01"
+    "kashfi-persian-lit-2020-01",
+    "whitman-leaves-02"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -348,16 +349,10 @@
     "6e6806220b84b8433a7e20b0a215582ac401c75d7dc7843576ce4f7ef09aac46",
     "ec40c5f53c626934cb84b9c86237943f814ed57b636f85ba64a017c6d208dda4",
     "b92a06086cf0242e3b1a92b484ac924a83c0a554231969dc673ae1fcd6df188f",
-    "a32c6a70b687ab650680269745585fdaff16577f463224125f5a8810f4c4ccb8"
+    "a32c6a70b687ab650680269745585fdaff16577f463224125f5a8810f4c4ccb8",
+    "643be28f5fa04338d5d29cb9133d23228033b39186ce3f3432b2b329cd142bea"
   ],
   "recent": [
-    {
-      "text": "A single amber leaf slips from a torn notebook page, its edge curling as the afternoon light thins, marking the quiet turn of the season.",
-      "poem_id": "celine-song-pastlives-2023-01",
-      "author": "Celine Song",
-      "style": "time",
-      "lens": "material"
-    },
     {
       "text": "A seedling darts along a breezy path, each leaf unfurling like a fresh promise that the sunrise will keep turning, urging restless hearts to keep stepping forward.",
       "poem_id": "zendaya-emmy-2020-01",
@@ -1050,6 +1045,13 @@
       "author": "بلقیس سلیمانی",
       "style": "address",
       "lens": "growth"
+    },
+    {
+      "text": "A kitchen timer clicks once, the second hand nudging forward, and the quiet kitchen seems to remember a forgotten version of itself.",
+      "poem_id": "whitman-leaves-02",
+      "author": "Walt Whitman",
+      "style": "time",
+      "lens": "domestic"
     }
   ],
   "pending": {
