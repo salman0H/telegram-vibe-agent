@@ -174,7 +174,11 @@
     "harvey-orbital-2023-01",
     "ferdowsi-modern-reading-2022-01",
     "kashfi-persian-lit-2020-01",
-    "whitman-leaves-02"
+    "whitman-leaves-02",
+    "yaghmaei-modern-poetry-2020-01",
+    "khayyam-rubai-20-02",
+    "amirshahi-prose-2018-01",
+    "roostayi-cinema-2022-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -350,37 +354,13 @@
     "ec40c5f53c626934cb84b9c86237943f814ed57b636f85ba64a017c6d208dda4",
     "b92a06086cf0242e3b1a92b484ac924a83c0a554231969dc673ae1fcd6df188f",
     "a32c6a70b687ab650680269745585fdaff16577f463224125f5a8810f4c4ccb8",
-    "643be28f5fa04338d5d29cb9133d23228033b39186ce3f3432b2b329cd142bea"
+    "643be28f5fa04338d5d29cb9133d23228033b39186ce3f3432b2b329cd142bea",
+    "dd912ddb3dca4997c74210bb2fa8f90ebb4a48b0577718b1ef816f8619dd085b",
+    "0dd8ad9480a82b0be696580ca138d81e016feda5abb6e3332f6911e2013ce11e",
+    "00086d5407a0e1e7e9eb2c5e91e38bf16bd06241e3052b2ee3876e9140f1a593",
+    "4c643fdcbdbf6cec6342d804a77ebc7c31a2f8e995aa1fd84c70afebf85fbecc"
   ],
   "recent": [
-    {
-      "text": "A seedling darts along a breezy path, each leaf unfurling like a fresh promise that the sunrise will keep turning, urging restless hearts to keep stepping forward.",
-      "poem_id": "zendaya-emmy-2020-01",
-      "author": "Zendaya",
-      "style": "motion",
-      "lens": "growth"
-    },
-    {
-      "text": "Clutch the lingering heat of a phantom hand, feeling the invisible weight of forgotten mornings settle into your ribs.",
-      "poem_id": "wells-aftersun-2022-01",
-      "author": "Charlotte Wells",
-      "style": "action",
-      "lens": "body"
-    },
-    {
-      "text": "قابلمه‌ای که هنوز بخار می‌کشد، در حالی که پنجرهٔ سرد صبح، پر از صدای پرنده‌ای که هنوز نرفته است.",
-      "poem_id": "babataher-15-01",
-      "author": "باباطاهر",
-      "style": "contrast",
-      "lens": "domestic"
-    },
-    {
-      "text": "نور زرد لامپی بر آسفالت خیس می‌تابد، جایی که سایه‌ای تنها یک نخ خاطره را می‌گیرد و در نبض شتاب‌زدهٔ شهر می‌نویسد.",
-      "poem_id": "sanapur-fiction-2018-01",
-      "author": "حسین سناپور",
-      "style": "fragment",
-      "lens": "light"
-    },
     {
       "text": "A lone train rolls across a sun‑bleached plain, each carriage a heartbeat that steadies wandering thoughts toward a horizon where yesterday's shadows dissolve into golden light.",
       "poem_id": "sorrentino-handofgod-2021-01",
@@ -1051,6 +1031,34 @@
       "poem_id": "whitman-leaves-02",
       "author": "Walt Whitman",
       "style": "time",
+      "lens": "domestic"
+    },
+    {
+      "text": "یک ورق نازک بر روی شیشه سرد می‌لغزد، نوری ریز می‌گیرد که مانند نگاه کوتاه قطاری در گذر می‌چرخد و ردِ جدایی را به‌جا می‌گذارد.",
+      "poem_id": "yaghmaei-modern-poetry-2020-01",
+      "author": "رسول یونان",
+      "style": "motion",
+      "lens": "material"
+    },
+    {
+      "text": "تابان می‌شود نور زردی که بر شیشهٔ بارانی می‌رقصد، همچون سؤال بی‌پاسخ در دلِ رقصی که مرزها را می‌شکند.",
+      "poem_id": "khayyam-rubai-20-02",
+      "author": "خیام",
+      "style": "action",
+      "lens": "light"
+    },
+    {
+      "text": "دست‌های گرم تو بر لبهٔ یخ‌زدهٔ ایستگاه می‌نشیند، نگاهی که هوا را به بوی نان تازه می‌سوزاند.",
+      "poem_id": "amirshahi-prose-2018-01",
+      "author": "مهشید امیرشاهی",
+      "style": "contrast",
+      "lens": "body"
+    },
+    {
+      "text": "یک قاشق چای خوری که در انتهایش یک قطره باران کوچک می‌چکد، صدای فشارهای نادانسته بر دوش خانواده را می‌شنود.",
+      "poem_id": "roostayi-cinema-2022-01",
+      "author": "سعید روستایی",
+      "style": "object",
       "lens": "domestic"
     }
   ],

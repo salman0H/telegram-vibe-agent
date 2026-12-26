@@ -21,7 +21,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 14 | Apocalyptica/ Jacoby Shaddix | 1. White Room (feat. Jacoby Shaddix) |
 | 15 | Seether | 1. Careless Whisper |
 | 16 | Mohsen Chavoshi | 1. Akharin Otoboos<br>2. Man Bayad Miraftam \[ Piano Version \] |
-| 17 | Mehrad Hidden | 1. Keybaz (Alternative Version)<br>2. Oon Rooz Hichvaght Nemiad<br>3. Maar<br>4. Ghal'e |
+| 17 | Mehrad Hidden | 1. Keybaz (Alternative Version)<br>2. Oon Rooz Hichvaght Nemiad<br>3. Maar<br>4. Ghal'e<br>5. Solhe Daroon Va Ashty Ba Onvar (feat. Pozx)<br>6. Raha (feat. Arash Dara)<br>7. Fooroodgah (feat. Canis Zakhmi)<br>8. Khabari Nist (Alternative Version) \[feat. Sijal\] |
 | 18 | O-HUM | 1. In Kherghe Biandaz |
 | 19 | Reza Yazdani | 1. Ahange Ghadimi |
 | 20 | ArgonA, Parsa Amini | 1. Mesale Naghz |
