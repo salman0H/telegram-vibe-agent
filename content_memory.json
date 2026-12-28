@@ -182,7 +182,10 @@
     "whitman-leaves-01",
     "entezami-legacy-2017-01",
     "bidel-ghazal-03",
-    "saadi-13-06"
+    "saadi-13-06",
+    "shakespeare-116-04",
+    "nassirian-art-2022-01",
+    "pressfield-artist-2016-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -366,30 +369,12 @@
     "dc1f43d358caaef726c1aa81b27cefab2c94e0339e1c7475bd4e77acee19dfa9",
     "4ecdd366e3758aea6c842c726d22fa79da0c1177c3ba710d8a2d4ee20f2b1db2",
     "9dc12b7c8824f283f3015ae65a98d5970adfeb54e3d62b2f954882ed1dbbc7d4",
-    "06c61a13840364b010ec940d11c959b4166d999306768fc6ba3fe69e889109f5"
+    "06c61a13840364b010ec940d11c959b4166d999306768fc6ba3fe69e889109f5",
+    "f49a56280943f6bd955041b9128ef886b4a674d70b0b01eacce3500facc15d99",
+    "4e2a206c608a65de9e522cb9e32051ba353c34ba25c0cbc93455a3381745aaaa",
+    "de7041e5f94f5fd15cc4cc2bad88d54c1734f56c1142fea5c3052810216fa76a"
   ],
   "recent": [
-    {
-      "text": "A warm pulse slides along the spine, each beat a soft glide that steadies breath like a tide pulling the heart forward.",
-      "poem_id": "walker-sleep-2017-01",
-      "author": "Matthew Walker",
-      "style": "motion",
-      "lens": "body"
-    },
-    {
-      "text": "A single sapling bends as the first frost kisses its new leaves, reminding us that quiet trust can sprout where certainty has yet to thaw.",
-      "poem_id": "triet-anatomy-2023-01",
-      "author": "Justine Triet",
-      "style": "time",
-      "lens": "growth"
-    },
-    {
-      "text": "می‌نویسم خطی واضح بر سنگفرش خیس، هر قدم شهر را به مسیر آزادی می‌کشاند.",
-      "poem_id": "fouladvand-philosophy-2019-01",
-      "author": "عزت‌الله فولادوند",
-      "style": "action",
-      "lens": "city"
-    },
     {
       "text": "A faint tremor runs along the skin of the empty hallway, each echo stretching like a distant star across the room's silent vastness.",
       "poem_id": "everett-james-2024-01",
@@ -1068,6 +1053,27 @@
       "author": "سعدی",
       "style": "sensation",
       "lens": "domestic"
+    },
+    {
+      "text": "A lone cactus stands on a sun‑bleached plain, while a shallow tide laps a glass‑smooth basin nearby, each pretending the other’s depth.",
+      "poem_id": "shakespeare-116-04",
+      "author": "William Shakespeare",
+      "style": "contrast",
+      "lens": "landscape"
+    },
+    {
+      "text": "دمی گرم از فنجان قهوه بر انگشتان می‌نشیند، سپس به آهستگی سرد می‌شود؛ همان‌گونه که هر نفس کاری‌ست که زمان را به جلو می‌کشاند.",
+      "poem_id": "nassirian-art-2022-01",
+      "author": "علی نصیریان",
+      "style": "time",
+      "lens": "body"
+    },
+    {
+      "text": "I imagine you watching the sapling lift its trembling leaves, daring the river's edge even as the current whispers doubts.",
+      "poem_id": "pressfield-artist-2016-01",
+      "author": "Steven Pressfield",
+      "style": "address",
+      "lens": "growth"
     }
   ],
   "pending": {

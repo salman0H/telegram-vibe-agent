@@ -85,30 +85,15 @@
     "taste_tags": []
   },
   {
-    "message_id": 1716,
-    "performer": "Two Feet",
-    "title": "I Feel Like I'm Drowning",
+    "message_id": 1720,
+    "performer": "Kaveh Afagh",
+    "title": "Bedrood",
     "caption": "",
-    "timestamp": 1798485925,
+    "timestamp": 1798494857,
     "taste_source": "vibe_admin",
-    "taste_tags": []
-  },
-  {
-    "message_id": 1717,
-    "performer": "Bamdad Afshar",
-    "title": "Dreamless (TV Version)",
-    "caption": "",
-    "timestamp": 1798485929,
-    "taste_source": "vibe_admin",
-    "taste_tags": []
-  },
-  {
-    "message_id": 1718,
-    "performer": "SYML",
-    "title": "Fear of the Water",
-    "caption": "",
-    "timestamp": 1798485933,
-    "taste_source": "vibe_admin",
-    "taste_tags": []
+    "taste_tags": [
+      "فارسی",
+      "Rock"
+    ]
   }
 ]
