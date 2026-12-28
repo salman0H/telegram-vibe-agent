@@ -106,7 +106,8 @@
       "Solhe Daroon Va Ashty Ba Onvar (feat. Pozx)",
       "Raha (feat. Arash Dara)",
       "Fooroodgah (feat. Canis Zakhmi)",
-      "Khabari Nist (Alternative Version) [feat. Sijal]"
+      "Khabari Nist (Alternative Version) [feat. Sijal]",
+      "Ghol Midam Bet Piano Version"
     ]
   },
   {
@@ -230,7 +231,8 @@
   {
     "artist": "Minoram",
     "tracks": [
-      "Soltane Ghalbha"
+      "Soltane Ghalbha",
+      "Ayeneh . Dahani Jerideh Az Faryad"
     ]
   },
   {
@@ -928,7 +930,8 @@
   {
     "artist": "Two Feet",
     "tracks": [
-      "Lost The Game"
+      "Lost The Game",
+      "I Feel Like I'm Drowning"
     ]
   },
   {
@@ -1164,6 +1167,30 @@
     "artist": "Grease",
     "tracks": [
       "Hopelessly Devoted To You"
+    ]
+  },
+  {
+    "artist": "Artoush",
+    "tracks": [
+      "Sang ghabre arezo"
+    ]
+  },
+  {
+    "artist": "Mehyad",
+    "tracks": [
+      "Tanhayi"
+    ]
+  },
+  {
+    "artist": "Bamdad Afshar",
+    "tracks": [
+      "Dreamless (TV Version)"
+    ]
+  },
+  {
+    "artist": "SYML",
+    "tracks": [
+      "Fear of the Water"
     ]
   }
 ]

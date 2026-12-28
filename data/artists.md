@@ -21,7 +21,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 14 | Apocalyptica/ Jacoby Shaddix | 1. White Room (feat. Jacoby Shaddix) |
 | 15 | Seether | 1. Careless Whisper |
 | 16 | Mohsen Chavoshi | 1. Akharin Otoboos<br>2. Man Bayad Miraftam \[ Piano Version \] |
-| 17 | Mehrad Hidden | 1. Keybaz (Alternative Version)<br>2. Oon Rooz Hichvaght Nemiad<br>3. Maar<br>4. Ghal'e<br>5. Solhe Daroon Va Ashty Ba Onvar (feat. Pozx)<br>6. Raha (feat. Arash Dara)<br>7. Fooroodgah (feat. Canis Zakhmi)<br>8. Khabari Nist (Alternative Version) \[feat. Sijal\] |
+| 17 | Mehrad Hidden | 1. Keybaz (Alternative Version)<br>2. Oon Rooz Hichvaght Nemiad<br>3. Maar<br>4. Ghal'e<br>5. Solhe Daroon Va Ashty Ba Onvar (feat. Pozx)<br>6. Raha (feat. Arash Dara)<br>7. Fooroodgah (feat. Canis Zakhmi)<br>8. Khabari Nist (Alternative Version) \[feat. Sijal\]<br>9. Ghol Midam Bet Piano Version |
 | 18 | O-HUM | 1. In Kherghe Biandaz |
 | 19 | Reza Yazdani | 1. Ahange Ghadimi |
 | 20 | ArgonA, Parsa Amini | 1. Mesale Naghz |
@@ -41,7 +41,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 34 | ابی | 1. گریه نکن |
 | 35 | گوگوش | 1. گریه کنم یا نکنم |
 | 36 | همایون شجریان | 1. گریه کن. |
-| 37 | Minoram | 1. Soltane Ghalbha |
+| 37 | Minoram | 1. Soltane Ghalbha<br>2. Ayeneh . Dahani Jerideh Az Faryad |
 | 38 | LISA | 1. SaWaDiKa |
 | 39 | Simin Ghanem | 1. Range mesi |
 | 40 | Daal Band | 1. Parvaze Tehran Shiraz |
@@ -155,7 +155,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 148 | The Neighbourhood | 1. Sadderdaze |
 | 149 | Floor Cry | 1. Happy Together |
 | 150 | Hypnogaja | 1. Here Comes The Rain Again |
-| 151 | Two Feet | 1. Lost The Game |
+| 151 | Two Feet | 1. Lost The Game<br>2. I Feel Like I'm Drowning |
 | 152 | Accept | 1. Kill the Pain |
 | 153 | Craig David | 1. Rise &amp; Fall |
 | 154 | Madrugada | 1. The Frontman |
@@ -195,3 +195,7 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 188 | کارن همایونفر | 1. برف روی کاج ها |
 | 189 | Fights Without Fears Within | 1. Self-Portrait |
 | 190 | Grease | 1. Hopelessly Devoted To You |
+| 191 | Artoush | 1. Sang ghabre arezo |
+| 192 | Mehyad | 1. Tanhayi |
+| 193 | Bamdad Afshar | 1. Dreamless (TV Version) |
+| 194 | SYML | 1. Fear of the Water |

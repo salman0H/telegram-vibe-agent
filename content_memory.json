@@ -179,7 +179,10 @@
     "khayyam-rubai-20-02",
     "amirshahi-prose-2018-01",
     "roostayi-cinema-2022-01",
-    "whitman-leaves-01"
+    "whitman-leaves-01",
+    "entezami-legacy-2017-01",
+    "bidel-ghazal-03",
+    "saadi-13-06"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -360,30 +363,12 @@
     "0dd8ad9480a82b0be696580ca138d81e016feda5abb6e3332f6911e2013ce11e",
     "00086d5407a0e1e7e9eb2c5e91e38bf16bd06241e3052b2ee3876e9140f1a593",
     "4c643fdcbdbf6cec6342d804a77ebc7c31a2f8e995aa1fd84c70afebf85fbecc",
-    "dc1f43d358caaef726c1aa81b27cefab2c94e0339e1c7475bd4e77acee19dfa9"
+    "dc1f43d358caaef726c1aa81b27cefab2c94e0339e1c7475bd4e77acee19dfa9",
+    "4ecdd366e3758aea6c842c726d22fa79da0c1177c3ba710d8a2d4ee20f2b1db2",
+    "9dc12b7c8824f283f3015ae65a98d5970adfeb54e3d62b2f954882ed1dbbc7d4",
+    "06c61a13840364b010ec940d11c959b4166d999306768fc6ba3fe69e889109f5"
   ],
   "recent": [
-    {
-      "text": "A cool pane of glass slides over your palm, catching the faint tremor of a whispered confession that feels like a stolen secret.",
-      "poem_id": "rubin-creative-2023-01",
-      "author": "Rick Rubin",
-      "style": "sensation",
-      "lens": "material"
-    },
-    {
-      "text": "Glide through the hushed hall, feeling the subtle pull of unseen threads that stitch distant moments together.",
-      "poem_id": "smith-wade-2018-01",
-      "author": "Tracy K. Smith",
-      "style": "action",
-      "lens": "space"
-    },
-    {
-      "text": "A kitchen kettle whistles, but instead of steam it releases tiny glowing fireflies, reminding the room that even the mundane can spark new verses.",
-      "poem_id": "whitman-leaves-05",
-      "author": "Walt Whitman",
-      "style": "object",
-      "lens": "domestic"
-    },
     {
       "text": "A warm pulse slides along the spine, each beat a soft glide that steadies breath like a tide pulling the heart forward.",
       "poem_id": "walker-sleep-2017-01",
@@ -1062,6 +1047,27 @@
       "author": "Walt Whitman",
       "style": "time",
       "lens": "material"
+    },
+    {
+      "text": "یک قدم آرام در راهرو خالی، صداهای ناشنیده پشت درها می‌چرخند، همان‌طور که نور کم‌سوی پنجره به‌تدریج فضا را می‌نقش می‌کشد.",
+      "poem_id": "entezami-legacy-2017-01",
+      "author": "عزت‌الله انتظامی",
+      "style": "motion",
+      "lens": "space"
+    },
+    {
+      "text": "می‌کارد نُت‌های پیانو به‌مانند دانه‌های سبز در خاک شب، تا به تدریج شاخه‌ای از امید شکل بگیرد.",
+      "poem_id": "bidel-ghazal-03",
+      "author": "بیدل دهلوی",
+      "style": "action",
+      "lens": "growth"
+    },
+    {
+      "text": "دست‌های سرد صبح در لبه‌ی شیشه‌ی آشپزخانه می‌لغزد، آینه‌ای که پادشاه و گدایی را بی‌تفاوت نشان می‌دهد، همچون نغمه‌ای ساده که در فضا می‌پیچد.",
+      "poem_id": "saadi-13-06",
+      "author": "سعدی",
+      "style": "sensation",
+      "lens": "domestic"
     }
   ],
   "pending": {
@@ -1153,6 +1159,15 @@
       "author": "سیمین بهبهانی",
       "style": "sensation",
       "lens": "landscape",
+      "original_caption": ""
+    },
+    "1714": {
+      "caption": "<b>«یک کتابچه که به‌ناگاه سوزن‌های سرد نفس شب را به صفحه می‌نویسد، وزن تنهای دل را به‌هم می‌چسباند.»</b>",
+      "text": "یک کتابچه که به‌ناگاه سوزن‌های سرد نفس شب را به صفحه می‌نویسد، وزن تنهای دل را به‌هم می‌چسباند.",
+      "poem_id": "behbahani-taraneh-2021-01",
+      "author": "ایرج جنتی عطایی",
+      "style": "object",
+      "lens": "body",
       "original_caption": ""
     }
   }
