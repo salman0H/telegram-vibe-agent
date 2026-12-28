@@ -178,7 +178,8 @@
     "yaghmaei-modern-poetry-2020-01",
     "khayyam-rubai-20-02",
     "amirshahi-prose-2018-01",
-    "roostayi-cinema-2022-01"
+    "roostayi-cinema-2022-01",
+    "whitman-leaves-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -358,16 +359,10 @@
     "dd912ddb3dca4997c74210bb2fa8f90ebb4a48b0577718b1ef816f8619dd085b",
     "0dd8ad9480a82b0be696580ca138d81e016feda5abb6e3332f6911e2013ce11e",
     "00086d5407a0e1e7e9eb2c5e91e38bf16bd06241e3052b2ee3876e9140f1a593",
-    "4c643fdcbdbf6cec6342d804a77ebc7c31a2f8e995aa1fd84c70afebf85fbecc"
+    "4c643fdcbdbf6cec6342d804a77ebc7c31a2f8e995aa1fd84c70afebf85fbecc",
+    "dc1f43d358caaef726c1aa81b27cefab2c94e0339e1c7475bd4e77acee19dfa9"
   ],
   "recent": [
-    {
-      "text": "A lone train rolls across a sun‑bleached plain, each carriage a heartbeat that steadies wandering thoughts toward a horizon where yesterday's shadows dissolve into golden light.",
-      "poem_id": "sorrentino-handofgod-2021-01",
-      "author": "Paolo Sorrentino",
-      "style": "motion",
-      "lens": "landscape"
-    },
     {
       "text": "A cool pane of glass slides over your palm, catching the faint tremor of a whispered confession that feels like a stolen secret.",
       "poem_id": "rubin-creative-2023-01",
@@ -1060,6 +1055,13 @@
       "author": "سعید روستایی",
       "style": "object",
       "lens": "domestic"
+    },
+    {
+      "text": "A frayed ribbon on the curtain shifts a millimeter, catching the sunrise that turns the stage lights from amber to rose.",
+      "poem_id": "whitman-leaves-01",
+      "author": "Walt Whitman",
+      "style": "time",
+      "lens": "material"
     }
   ],
   "pending": {
