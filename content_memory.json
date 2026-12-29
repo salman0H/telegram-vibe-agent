@@ -185,7 +185,8 @@
     "saadi-13-06",
     "shakespeare-116-04",
     "nassirian-art-2022-01",
-    "pressfield-artist-2016-01"
+    "pressfield-artist-2016-01",
+    "saadi-golestan-1-10-04"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -372,16 +373,10 @@
     "06c61a13840364b010ec940d11c959b4166d999306768fc6ba3fe69e889109f5",
     "f49a56280943f6bd955041b9128ef886b4a674d70b0b01eacce3500facc15d99",
     "4e2a206c608a65de9e522cb9e32051ba353c34ba25c0cbc93455a3381745aaaa",
-    "de7041e5f94f5fd15cc4cc2bad88d54c1734f56c1142fea5c3052810216fa76a"
+    "de7041e5f94f5fd15cc4cc2bad88d54c1734f56c1142fea5c3052810216fa76a",
+    "931b8dd168bd530a9fe95e867bf7c8250f8a3d42be69aed78858e06dacb9b64e"
   ],
   "recent": [
-    {
-      "text": "A faint tremor runs along the skin of the empty hallway, each echo stretching like a distant star across the room's silent vastness.",
-      "poem_id": "everett-james-2024-01",
-      "author": "Percival Everett",
-      "style": "sensation",
-      "lens": "space"
-    },
     {
       "text": "A steady hand slides a sheet of metal across glass, each silent glide echoing the disciplined stride of a runner tracing invisible lines toward an unseen finale.",
       "poem_id": "murakami-novelist-2022-01",
@@ -1074,6 +1069,13 @@
       "author": "Steven Pressfield",
       "style": "address",
       "lens": "growth"
+    },
+    {
+      "text": "پرتاب می‌کند نور کم‌سوی پنجره به گوشهٔ خالی اتاق، چون جرعه‌ای از سکوت که در فواصل بی‌پایان می‌رقصد.",
+      "poem_id": "saadi-golestan-1-10-04",
+      "author": "سعدی",
+      "style": "action",
+      "lens": "space"
     }
   ],
   "pending": {
