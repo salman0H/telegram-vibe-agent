@@ -200,3 +200,4 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 193 | Bamdad Afshar | 1. Dreamless (TV Version) |
 | 194 | SYML | 1. Fear of the Water |
 | 195 | Kaveh Afagh | 1. Bedrood |
+| 196 | TalkinToys | 1. Cold Summer |
