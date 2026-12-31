@@ -188,7 +188,10 @@
     "pressfield-artist-2016-01",
     "saadi-golestan-1-10-04",
     "puff-tufte-data-2020-01",
-    "babataher-15-02"
+    "babataher-15-02",
+    "alizade-music-2018-01",
+    "saadi-golestan-1-10-05",
+    "attar-mantiq-02"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -378,30 +381,12 @@
     "de7041e5f94f5fd15cc4cc2bad88d54c1734f56c1142fea5c3052810216fa76a",
     "931b8dd168bd530a9fe95e867bf7c8250f8a3d42be69aed78858e06dacb9b64e",
     "4e741ac490c1fba549ffb226ef513d86c88a3ce98f521ba2a3b55a3bd0ac6443",
-    "9a74a0316e0dbc8dc47041d39260b8b6479118de91ba7cf38c27c620118091e7"
+    "9a74a0316e0dbc8dc47041d39260b8b6479118de91ba7cf38c27c620118091e7",
+    "bfe025994f4c7bcec16ffb2be7dfbd850bc9f8e3e65eb7ff2c8eaf95d8e7c987",
+    "1f3d8ddfad01f4fa55b7f4d19194c2832c9f8c80c9dd2a58fa9d1225eb659808",
+    "98ae3a1056c13adf733ce80ecf870d8a658aa669bc5e242e2de569459890ca36"
   ],
   "recent": [
-    {
-      "text": "A wind‑swept prairie stretches beneath a solitary lighthouse, its beam searching a horizon that never meets the open plain.",
-      "poem_id": "obama-farewell-2017-02",
-      "author": "Barack Obama",
-      "style": "contrast",
-      "lens": "landscape"
-    },
-    {
-      "text": "You, who once planted the seed of curiosity, now watch the sapling stretch toward sunrise, grateful for each unfurling leaf.",
-      "poem_id": "colman-oscar-2019-01",
-      "author": "Olivia Colman",
-      "style": "address",
-      "lens": "growth"
-    },
-    {
-      "text": "Grip the warm edge of a dim phone, the chill of the night seeping into your skin as the silent buzz whispers a lingering doubt.",
-      "poem_id": "blanchett-venice-2022-01",
-      "author": "Cate Blanchett",
-      "style": "action",
-      "lens": "body"
-    },
     {
       "text": "She slides a chipped mug across the kitchen counter, each wobble echoing the quiet resolve to keep the night’s unanswered words moving forward.",
       "poem_id": "hamaguchi-drive-2021-01",
@@ -1080,6 +1065,27 @@
       "author": "باباطاهر",
       "style": "sensation",
       "lens": "body"
+    },
+    {
+      "text": "در امتداد دشت وسیع، قدم‌های ناهموار به رقص می‌آیند، همچون نوار نقره‌ای که افق را به نوایی تازه می‌کشاند.",
+      "poem_id": "alizade-music-2018-01",
+      "author": "حسین علیزاده",
+      "style": "motion",
+      "lens": "landscape"
+    },
+    {
+      "text": "یک دانه سبز در دل برف می‌جوشد، در حالی که ریشه‌های خشک‌سیر به آسمان سرد می‌نگرند.",
+      "poem_id": "saadi-golestan-1-10-05",
+      "author": "سعدی",
+      "style": "contrast",
+      "lens": "growth"
+    },
+    {
+      "text": "بارانی که روی قفل آهنی ایستگاه می‌چکد، نغمه‌ای خسته را به مسیر خالی خیابان می‌سپارد.",
+      "poem_id": "attar-mantiq-02",
+      "author": "عطار",
+      "style": "fragment",
+      "lens": "city"
     }
   ],
   "pending": {

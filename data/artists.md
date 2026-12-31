@@ -195,10 +195,12 @@ Generated from `artist_tracks.json`; updated automatically when channel audio is
 | 188 | کارن همایونفر | 1. برف روی کاج ها |
 | 189 | Fights Without Fears Within | 1. Self-Portrait |
 | 190 | Grease | 1. Hopelessly Devoted To You |
-| 191 | Artoush | 1. Sang ghabre arezo |
+| 191 | Artoush | 1. Sang ghabre arezo<br>2. Ghamgin |
 | 192 | Mehyad | 1. Tanhayi |
 | 193 | Bamdad Afshar | 1. Dreamless (TV Version) |
 | 194 | SYML | 1. Fear of the Water |
 | 195 | Kaveh Afagh | 1. Bedrood |
 | 196 | TalkinToys | 1. Cold Summer |
 | 197 | Dariush | 1. Ay Eshgh (Feat. Faramarz Aslani) |
+| 198 | Mahan Farzad | 1. Close |
+| 199 | Googoosh | 1. Hamsafar |
