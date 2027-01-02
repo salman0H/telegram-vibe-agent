@@ -191,7 +191,12 @@
     "babataher-15-02",
     "alizade-music-2018-01",
     "saadi-golestan-1-10-05",
-    "attar-mantiq-02"
+    "attar-mantiq-02",
+    "hinton-ai-2024-01",
+    "keats-urn-03",
+    "alexievich-nobel-2015-01",
+    "milton-paradise-02",
+    "shakespeare-116-01"
   ],
   "fingerprints": [
     "3c9092133a1f37546f64db7f68e26515a2b6c531a74f002e1d2c5fefd0b6614b",
@@ -384,44 +389,14 @@
     "9a74a0316e0dbc8dc47041d39260b8b6479118de91ba7cf38c27c620118091e7",
     "bfe025994f4c7bcec16ffb2be7dfbd850bc9f8e3e65eb7ff2c8eaf95d8e7c987",
     "1f3d8ddfad01f4fa55b7f4d19194c2832c9f8c80c9dd2a58fa9d1225eb659808",
-    "98ae3a1056c13adf733ce80ecf870d8a658aa669bc5e242e2de569459890ca36"
+    "98ae3a1056c13adf733ce80ecf870d8a658aa669bc5e242e2de569459890ca36",
+    "13c6e804fa2e33701945ca2803756df8329321cebf0fda733f0cff8ff738600d",
+    "7491406119ab052402d95e9ca8e49635491109db2b5c2a6aa8255d2f77ff1390",
+    "7d8563eb3bf9cb7f25a6dadfa1dbab02ce395d06b89ae31026ec693e018e33b8",
+    "24a089212aeba576f0d5d23842f4eb3520e392c316d70a90837a8a72cd732e66",
+    "f937771819020ae486c890577ffecc29c7099b70e758c25c8fd66d29fb699c11"
   ],
   "recent": [
-    {
-      "text": "She slides a chipped mug across the kitchen counter, each wobble echoing the quiet resolve to keep the night’s unanswered words moving forward.",
-      "poem_id": "hamaguchi-drive-2021-01",
-      "author": "Ryusuke Hamaguchi",
-      "style": "motion",
-      "lens": "domestic"
-    },
-    {
-      "text": "A cracked road sign, suddenly sprouting tiny neon vines, stretches toward the horizon like a restless compass guiding an untamed mind.",
-      "poem_id": "dafoe-wonder-2024-01",
-      "author": "Willem Dafoe",
-      "style": "object",
-      "lens": "landscape"
-    },
-    {
-      "text": "I fold the frayed ribbon of our last note between glass pages, hoping the thin silver line will carry your silence back to me.",
-      "poem_id": "altman-future-2023-01",
-      "author": "Sam Altman",
-      "style": "address",
-      "lens": "material"
-    },
-    {
-      "text": "A faint shiver ripples along my arms, as if new shoots are pushing through thawing earth, coaxing the old roots to stretch toward the sunrise.",
-      "poem_id": "shakespeare-116-03",
-      "author": "William Shakespeare",
-      "style": "sensation",
-      "lens": "growth"
-    },
-    {
-      "text": "A cracked mug rests on the windowsill, catching the sunrise, as if the day itself refuses to belong to anyone.",
-      "poem_id": "swinton-cinema-2021-01",
-      "author": "Tilda Swinton",
-      "style": "fragment",
-      "lens": "domestic"
-    },
     {
       "text": "Press your palm against a cold window as the breath of memory steadies the tremor of a lingering ache.",
       "poem_id": "murch-editing-modern-01",
@@ -1084,6 +1059,41 @@
       "text": "بارانی که روی قفل آهنی ایستگاه می‌چکد، نغمه‌ای خسته را به مسیر خالی خیابان می‌سپارد.",
       "poem_id": "attar-mantiq-02",
       "author": "عطار",
+      "style": "fragment",
+      "lens": "city"
+    },
+    {
+      "text": "A ceramic mug, its porcelain walls flickering with a soft circuit glow, begins to echo distant drumbeats, as if the quiet kitchen were rehearsing a restless rebellion.",
+      "poem_id": "hinton-ai-2024-01",
+      "author": "Geoffrey Hinton",
+      "style": "object",
+      "lens": "domestic"
+    },
+    {
+      "text": "The cool glide of glass across fingertips traces a silent line, where the sharp clarity of truth meets the soft blur of beauty, like ink spilling on a translucent sheet.",
+      "poem_id": "keats-urn-03",
+      "author": "John Keats",
+      "style": "sensation",
+      "lens": "material"
+    },
+    {
+      "text": "A lone windmill turns slower as the sun slides toward the horizon, each creak marking the quiet persistence of countless unnoticed moments.",
+      "poem_id": "alexievich-nobel-2015-01",
+      "author": "Svetlana Alexievich",
+      "style": "time",
+      "lens": "landscape"
+    },
+    {
+      "text": "Unfurl like a sapling thrust into tide, the melody pushes forward, coaxing each note to root in the shifting sands of sunrise.",
+      "poem_id": "milton-paradise-02",
+      "author": "John Milton",
+      "style": "action",
+      "lens": "growth"
+    },
+    {
+      "text": "A lone tram glides past a graffiti‑sprayed alley, its metal heart humming like a promise that refuses to rust.",
+      "poem_id": "shakespeare-116-01",
+      "author": "William Shakespeare",
       "style": "fragment",
       "lens": "city"
     }
